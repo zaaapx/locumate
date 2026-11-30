@@ -29,13 +29,29 @@
   .dl{display:flex;flex-wrap:wrap;gap:8px 20px;padding:0 16px 16px}
   .dl a{display:inline-block;margin:0;padding:4px 0;border:0;border-radius:0;color:#0B359A;font-size:14px;font-weight:600}
   .dl a:hover{text-decoration:underline}
+  .all{margin-top:24px;padding:16px 16px 0;border-radius:14px;background:#F2F5FB}
+  .all b{display:block;font-size:15px}.all span{display:block;color:#757575;font-size:14px;margin:4px 0 8px}
+  .all .dl{padding:0 0 12px}
 </style>
 </head>
 <body>
 <h1>Locumate prototypes</h1>
 <p>Interactive prototypes for the Locumate mobile app redesign. Dummy data only.</p>
-<div class="card"><a class="main" href="onboarding-pharmacy-ui/index.html" data-scen>UI: Onboarding &gt; Pharmacy professional &gt; Pharmacist &gt; Shift work<span>UI prototype: final screens in the client's current design, with screen states</span></a>
-<div class="dl"><a href="onboarding-pharmacy-ui/index.html" download="locumate-onboarding-pharmacist-shift-work.html" title="The prototype as one HTML file: markup, styles and logic of every screen and state">Download code (.html)</a><a href="tokens/locumate-tokens.css" download="locumate-tokens.css" title="Figma colours, type, spacing, radii and shadows as CSS variables, plus Element Plus 1.0.2 theme variables">Design tokens (.css)</a><a href="tokens/locumate-tokens.json" download="locumate-tokens.json" title="The same tokens in the W3C design tokens format">Design tokens (.json)</a></div></div>
+<div class="all"><b>For developers</b><span>Every prototype, this menu and the design tokens in one archive. Unzip it and open index.html.</span><div class="dl"><a href="locumate-prototypes.zip" download="locumate-prototypes.zip" title="All prototypes, this menu and the design tokens">Download all (.zip)</a><a href="tokens/locumate-tokens.css" download="locumate-tokens.css" title="Figma colours, type, spacing, radii and shadows as CSS variables, plus Element Plus 1.0.2 theme variables">Design tokens (.css)</a><a href="tokens/locumate-tokens.json" download="locumate-tokens.json" title="The same tokens in the W3C design tokens format">Design tokens (.json)</a></div></div>
+<div class="card"><a class="main" href="onboarding-pharmacy-ui/index.html" data-scen>UI &gt; Sign Up &gt; Pharmacy professional &gt; Pharmacist &gt; Shift work<span>UI prototype: final screens in the client's current design, with screen states</span></a>
+<div class="dl"><a href="onboarding-pharmacy-ui/index.html" download="locumate-onboarding-pharmacist-shift-work.html" title="The prototype as one HTML file: markup, styles and logic of every screen and state">Download code (.html)</a></div></div>
+<div class="card"><a class="main" href="onboarding-pharmacy-ftpt-ui/index.html" data-scen="signup|1 · Sign up → Home;later|2 · Resume added later;verified|3 · Apply for a job">UI &gt; Sign Up &gt; Pharmacy professional &gt; Pharmacist &gt; Full-time / part-time<span>UI prototype: sign-up, job board, apply with missing items, optional profile steps</span></a>
+<div class="dl"><a href="onboarding-pharmacy-ftpt-ui/index.html" download="locumate-onboarding-pharmacist-full-time-part-time.html" title="The prototype as one HTML file: markup, styles and logic of every screen and state">Download code (.html)</a></div></div>
+<div class="card"><a class="main" href="onboarding-pharmacy-dt-ui/index.html" data-scen="signup|1 · Sign up → Home;later|2 · Resume added later;verified|3 · Apply for a job">UI &gt; Sign Up &gt; Pharmacy professional &gt; Dispensary technician<span>UI prototype: sign-up, job board, apply with missing items, optional profile steps</span></a>
+<div class="dl"><a href="onboarding-pharmacy-dt-ui/index.html" download="locumate-onboarding-dispensary-technician.html" title="The prototype as one HTML file: markup, styles and logic of every screen and state">Download code (.html)</a></div></div>
+<div class="card"><a class="main" href="onboarding-pharmacy-si-ui/index.html" data-scen="signup|1 · Sign up → Home;later|2 · Resume added later;verified|3 · Apply for a job">UI &gt; Sign Up &gt; Pharmacy professional &gt; Student / intern<span>UI prototype: sign-up with your studies, job board, apply with missing items</span></a>
+<div class="dl"><a href="onboarding-pharmacy-si-ui/index.html" download="locumate-onboarding-student-intern.html" title="The prototype as one HTML file: markup, styles and logic of every screen and state">Download code (.html)</a></div></div>
+<div class="card"><a class="main" href="onboarding-pharmacy-rs-ui/index.html" data-scen="signup|1 · Sign up → Home;later|2 · Resume added later;verified|3 · Apply for a job">UI &gt; Sign Up &gt; Pharmacy professional &gt; Retail staff<span>UI prototype: sign-up, job board, apply with missing items, optional profile steps</span></a>
+<div class="dl"><a href="onboarding-pharmacy-rs-ui/index.html" download="locumate-onboarding-retail-staff.html" title="The prototype as one HTML file: markup, styles and logic of every screen and state">Download code (.html)</a></div></div>
+<div class="card"><a class="main" href="onboarding-employer-ui/index.html" data-scen="signup|1 · Sign up → Home;later|2 · Create a vacancy → what's missing;verified|3 · Optional company details">UI &gt; Sign Up &gt; Employer<span>UI prototype: short sign-up, My Jobs, what's needed before you publish, optional company details</span></a>
+<div class="dl"><a href="onboarding-employer-ui/index.html" download="locumate-employer.html" title="The prototype as one HTML file: markup, styles and logic of every screen and state">Download code (.html)</a></div></div>
+<div class="card"><a class="main" href="account-access-ui/index.html" data-scen="signup|1 · Sign in;later|2 · Forgot password;verified|3 · Job board without an account">UI &gt; Login and account access<span>UI prototype: sign in, reset password, job board without an account</span></a>
+<div class="dl"><a href="account-access-ui/index.html" download="locumate-login-and-account-access.html" title="The prototype as one HTML file: markup, styles and logic of every screen and state">Download code (.html)</a></div></div>
 <a href="onboarding-pharmacy-wireframes/index.html" data-scen>Wireframes: Onboarding &gt; Pharmacy professional &gt; Pharmacist &gt; Shift work<span>Wireframes: documents-first sign-up, verification states, apply with missing items</span></a>
 <div class="ov" onclick="closeSc()"></div><div class="sh" role="dialog" aria-modal="true" aria-labelledby="shT"><div class="hd"><b id="shT"></b><button class="x" aria-label="Close" onclick="closeSc()">✕</button></div><p class="s">Choose a scenario</p><div id="shL"></div></div>
 <script>
@@ -43,7 +59,7 @@ const SCN=[["signup", "1 · Sign up → in review"], ["later", "2 · Documents a
 const mob=()=>matchMedia('(max-width:760px)').matches;
 document.querySelectorAll('a[data-scen]').forEach(a=>a.addEventListener('click',e=>{if(!mob())return;e.preventDefault();
   document.getElementById('shT').textContent=a.firstChild.textContent.trim();
-  document.getElementById('shL').innerHTML=SCN.map(([k,t])=>`<a href="${a.getAttribute('href')}#scen=${k}">${t}</a>`).join('');
+  const own=a.dataset.scen?a.dataset.scen.split(';').map(x=>x.split('|')):SCN;document.getElementById('shL').innerHTML=own.map(([k,t])=>`<a href="${a.getAttribute('href')}#scen=${k}">${t}</a>`).join('');
   document.body.classList.add('open');}));
 function closeSc(){document.body.classList.remove('open');}
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeSc();});
