@@ -1335,16 +1335,21 @@ const SCREENS=[
 /* the panel mirrors the Figma section 3510:38195 (Employer), screen codes C1 · Exx */
 const GROUPS=[
  ['Sign Up',[['splash','S00','Splash'],['welcome','E00','Welcome'],['erole','E01','Role — Employer'],['guide1','E01a','Quick guide — 1 of 3'],['guide2','E01b','Quick guide — 2 of 3'],['guide3','E01c','Quick guide — 3 of 3'],['account','E02','Create account'],['otp','E02a','Email code — sheet'],['company','E03','About your company'],['ctype','E03a','Company type — sheet'],['csub','E03b','Sub type — sheet'],['elogo','E03c','Company logo — sheet']]],
- ['Home',[['eLoad','E10g','Home — loading'],['eHome','E10a','Home — after sign-up'],['eApps','E10j','Home — Applicants empty'],['ePrev','E10k','Home — Previous jobs empty'],['eAll','E10b','All items'],['eSet','E10c','Home — all set']]],
- ['Before you publish',[['ePub','E11','Before you publish — sheet'],['eAbn','E11b','ABN'],['eAbnErr','E11b1','ABN — error'],['eAddr','E11c','Business address'],['eMob','E11d','Mobile number'],['eSms','E11e','SMS code — sheet'],['eReady','E11f','Home — ready to publish']]],
- ['Your company · optional',[['eCont','E12a','Contacts'],['eEmm','E12b','EMM software'],['eEmmPick','E12b1','EMM software — picker'],['eAdc','E12c','Dispensing cabinets'],['eAdcPick','E12c1','Dispensing cabinets — sheet']]]];
+ ['Home · jobs only',[['eLoad','E10g','Home — loading'],['eHome','E10a','Home — after sign-up'],['eApps','E10j','Home — Applicants empty'],['ePrev','E10k','Home — Previous jobs empty'],['eAll','E10b','All items'],['eSet','E10c','Home — all set']]],
+ ['Post a job',[['ePub','E11','Before you post a job — sheet'],['eMob','E11d','Mobile number'],['eSms','E11e','SMS code — sheet'],['eReady','E11f','Home — ready to post jobs']]],
+ ['Your company · optional',[['eAbn','E12a','ABN'],['eAbnErr','E12a1','ABN — error'],['eAddr','E12b','Business address'],['eCont','E12c','Contacts'],['eEmm','E12d','EMM software'],['eEmmPick','E12d1','EMM software — picker'],['eAdc','E12e','Dispensing cabinets'],['eAdcPick','E12e1','Dispensing cabinets — sheet']]],
+ ['Jobs and shifts · home',[['sHome','E20a','Shifts — after sign-up'],['sJobs','E20b','Job Board — after sign-up'],['sAll','E20c','All items'],['sMobDone','E20d','Shifts — mobile verified']]],
+ ['Before you post shifts',[['sPub','E21','Before you post shifts — sheet'],['sAbn','E21a','ABN — 1 of 5'],['sAddr','E21b','Business address — 2 of 5'],['sCont','E21c','Contacts — 3 of 5'],['sEmm','E21d','EMM software — 4 of 5'],['sAdc','E21e','Dispensing cabinets — 5 of 5'],['sLeave','E21f','Leave unfinished — alert'],['sCheck','E21g','Checking your details']]],
+ ['Verification',[['sRev','E22a','Shifts — in review'],['sRevSheet','E22b','Post a shift — in review — sheet'],['sAllRev','E22c','All items — in review'],['sAttn','E23a','Shifts — needs attention'],['sSet','E24','Shifts — all set']]]];
 const SC={
-  signup:{t:'1 · Sign up → Home',l:[...GROUPS[0][1],...GROUPS[1][1]]},
-  later:{t:'2 · Create a vacancy → what\'s missing',l:GROUPS[2][1]},
-  verified:{t:'3 · Optional company details',l:GROUPS[3][1]}};
+  signup:{t:'1 · Sign up → Home (jobs only)',l:[...GROUPS[0][1],...GROUPS[1][1]]},
+  later:{t:'2 · Post a job → mobile number',l:GROUPS[2][1]},
+  verified:{t:'3 · Optional company details',l:GROUPS[3][1]},
+  shifts:{t:'4 · Jobs and shifts → post a shift',l:[...GROUPS[4][1],...GROUPS[5][1]]},
+  review:{t:'5 · Verification',l:GROUPS[6][1]}};
 let SCN='signup';
 const FIGURL='https://www.figma.com/design/SyRRLLJajD6Yyz8VBrpvyh/Andrii---Locumate_AUS_MobileApp--Copy-?node-id=';
-const FIG={"E00": "3510-38196", "E01": "3510-38212", "E02": "3510-38222", "E02a": "3510-38232", "E03": "3510-38255", "E03a": "3510-38280", "E03b": "3510-38313", "E03c": "3510-38346", "E10a": "3510-38378", "E10g": "3510-38392", "E10j": "3510-38407", "E10k": "3510-38421", "E10b": "3510-38435", "E10c": "3510-38467", "E11": "3510-38481", "E11b": "3510-38543", "E11b1": "3510-38553", "E11c": "3510-38563", "E11d": "3510-38589", "E11e": "3510-38599", "E11f": "3510-38622", "E12a": "3510-38636", "E12b": "3510-38646", "E12b1": "3510-38658", "E12c": "3510-38699", "E12c1": "3510-38712", "S00": "3595-42655", "E01a": "3595-42380", "E01b": "3598-43854", "E01c": "3598-43898"};
+const FIG={"E00": "3510-38196", "E01": "3510-38212", "E02": "3510-38222", "E02a": "3510-38232", "E03": "3510-38255", "E03a": "3510-38280", "E03b": "3510-38313", "E03c": "3510-38346", "E10a": "3510-38378", "E10g": "3510-38392", "E10j": "3510-38407", "E10k": "3510-38421", "E10b": "3510-38435", "E10c": "3510-38467", "E11": "3510-38481", "E11d": "3510-38589", "E11e": "3510-38599", "E11f": "3510-38622", "S00": "3595-42655", "E01a": "3595-42380", "E01b": "3598-43854", "E01c": "3598-43898", "E12a": "3510-38543", "E12a1": "3510-38553", "E12b": "3510-38563", "E12c": "3510-38636", "E12d": "3510-38646", "E12d1": "3510-38658", "E12e": "3510-38699", "E12e1": "3510-38712", "E20a": "3664-42299", "E20b": "3664-42639", "E20c": "3664-42919", "E20d": "3664-43091", "E21": "3665-43260", "E21a": "3665-43641", "E21b": "3665-43738", "E21c": "3665-43837", "E21d": "3665-43901", "E21e": "3665-43960", "E21f": "3665-44067", "E21g": "3665-44106", "E22a": "3665-44283", "E22b": "3665-44383", "E22c": "3665-44728", "E23a": "3665-44900", "E24": "3665-44950"};
 const FIGPOST={"upload":()=>{S.idType=PREF.idType='Driver licence';render()},"L:fix":()=>{S.idType=PREF.idType='Driver licence';render()},"A:fix":()=>{S.idType=PREF.idType='Driver licence';render()},"account":()=>{stSet(1)},"otp":()=>{S.otp='491';render()},"general":()=>{stSet(1)},"avatar":()=>{pre();render()},"ahpra":()=>{setF({ahpra:'PHA0001234567'});render()},"V:filters":()=>{S.flt2={type:['Full time'],skills:['Medication packing','Vaccinations']};render()},"V:mobile":()=>{setF({mob:'412 345 678'});render()},"V:sms":()=>{S.otp='491';render()},"V:prof":()=>{stSet(2)},"V:exp":()=>{stSet(1)},"V:travel":()=>{stSet(1)},"V:super":()=>{setF({sup_fund:'AustralianSuper'});render()},"V:pexp":()=>{stSet(1)}};
 const STSEM={
  role:{Start:'01',Filled:'01a'},
@@ -1665,7 +1670,7 @@ const V={};
 V.credpick=()=>credPickView();
 /* ---------- splash and quick guides: shown once, after the role choice ---------- */
 const GTX={pro:[['Your profile does the work','Add your experience once. Pharmacies see it every time you apply.'],['Work that fits you','We match you by location, skills and the software you know.'],['Know what to expect','See the pay, hours and software before you apply.']],
-  emp:[['Post a vacancy in minutes','Add only the details that matter. Professionals near you see it straight away.'],['See who applies',"Check each applicant's experience and credentials in one place."],['Keep track of every shift','See booked shifts in your calendar and message professionals.']]};
+  emp:[['Post a job in minutes','Add only the details that matter. Professionals near you see it straight away.'],['See who applies',"Check each applicant's experience and credentials in one place."],['Keep track of every shift','See booked shifts in your calendar and message professionals.']]};
 let GD=/*GD*/{mode:'pro',prof:{init:'OB',name:'Olivia Bennett',role:'Pharmacist · Sydney NSW',skills:['Dispensing','Vaccinations','Patient counselling','Compounding','Medication reviews']},det:{title:'Pharmacist',sub:'Priceline Pharmacy · Surry Hills NSW',rows:[['$56.00–$58.00 per hour','Full time','dollar'],['120 Crown St, Surry Hills NSW 2010','Surry Hills · about 3 km','pin'],['FredNXT','Pharmacy software','brief']]}}/*GD*/;
 const GPH={ob:'data:image/jpeg;base64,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',ec:'data:image/jpeg;base64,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'};GD.prof.ph=GPH.ob;
 const GCARDS=[{n:'Priceline Pharmacy',d:'about 3 km',addr:'120 Crown St, Surry Hills NSW 2010'},{n:'TerryWhite Chemmart',d:'about 6 km',addr:'285 King St, Newtown NSW 2042'}];
@@ -1675,7 +1680,7 @@ const gCard=(x,bm=true)=>`<div class="scard2"><div class="top"><span class="plog
 const gProf=(p,n=99)=>`<div class="gd-prof"><span class="gd-ava">${p.ph?`<img src="${p.ph}" alt="">`:p.init}</span><span><b>${p.name}</b><small>${p.role}</small></span></div><div class="gd-tags">${p.skills.slice(0,n).map(x=>`<span class="tg">${x}</span>`).join('')}</div>`;
 function gVis(i){
   if(GD.mode==='emp'){
-    if(i===0)return gCard(GCARDS[0],false)+`<div style="display:flex;justify-content:center">${btn('Publish vacancy','primary small','')}</div>`;
+    if(i===0)return gCard(GCARDS[0],false)+`<div style="display:flex;justify-content:center">${btn('Post job','text small','')}</div>`;
     if(i===1)return [GD.prof,{init:'EC',name:'Emily Carter',role:'Dispensary Technician',skills:['Dispensing','Stock control'],ph:GPH.ec}].map(p=>`<div class="gd-card sm">${gProf(p,2)}</div>`).join('');
     const D=['M','T','W','T','F','S','S'];
     return `<div class="gd-card sm"><b style="font:600 14px/18px var(--ff)">December 2026</b><div class="gd-week">${D.map((d,k)=>`<div class="${k===3?'on':''}"><small>${d}</small>${7+k}</div>`).join('')}</div>${row({t:GD.prof.name,s:'Thu 10 Dec · 9 am – 5 pm',ic:'cal',chev:false})}</div>
@@ -1696,129 +1701,213 @@ function guideNext(){if((S.gi||0)<2){S.gi=(S.gi||0)+1;render();}else guideDone()
 function guideDone(){S.gi=2;openSheet('docsInfo');}
 function splashGo(){S=fresh();S.stack=['splash'];render();clearTimeout(window._spT);window._spT=setTimeout(()=>{if(cur()==='splash'){S.stack=['welcome'];S.anim=true;render();}},1400);}
 function gJump(n){jump('role1');S.stack.push('guide');S.gi=n;S.anim=false;render();}
-/* ---------- employer: short sign-up, My Jobs, before you publish, optional company details ---------- */
+/* ---------- employer: short sign-up, two company kinds (jobs only / jobs and shifts), post a job, post a shift, verification ---------- */
 const EADDR=['Swanston Street, Melbourne VIC','Swanston Street, Carlton VIC','Swanston Street, Southbank VIC'];
 const eAddrList=()=>{EADDR.forEach(x=>{if(!ADDR.includes(x))ADDR.push(x);});};
-const PUB=[{id:'abn',t:'ABN',s:'11 digits, we check it with the ABR',ls:'Australian Business Number, 11 digits',a:'Add',ic:'doc'},{id:'addr',t:'Business address',s:'Where professionals will work',ls:'Where professionals will work',a:'Add',ic:'pin'},{id:'mob',t:'Mobile number',s:"We'll text you a code",ls:"We'll text you a code",a:'Verify',ic:'phone'}];
-const EOPT=[{id:'cont',t:'Contacts',s:'Shown after a booking is confirmed',ic:'faceid'},{id:'emm',t:'EMM software',s:'Electronic medication management',ic:'doc'},{id:'adc',t:'Dispensing cabinets',s:'Automated dispensing cabinets (ADC)',ic:'grid'}];
+const EIT={mob:{t:'Mobile number',s:"We'll text you a code",a:'Verify',ic:'phone'},
+  abn:{t:'ABN',s:'11 digits, we check it with the ABR',ls:'Australian Business Number, 11 digits',a:'Add',ic:'doc'},
+  addr:{t:'Business address',s:'Where professionals will work',a:'Add',ic:'pin'},
+  cont:{t:'Contacts',s:'Shown after a booking is confirmed',ss:'Contact person and billing email',a:'Add',ic:'faceid'},
+  emm:{t:'EMM software',s:'Electronic medication management',a:'Add',ic:'doc'},
+  adc:{t:'Dispensing cabinets',s:'Automated dispensing cabinets (ADC)',a:'Add',ic:'grid'}};
+const ECO=['abn','addr','cont','emm','adc'];
 const EMM=['iPharmacy','Meditech','Merlin','Merlin MAP','CHARM (Chemotherapy ARIA System)','Cerner Millennium','EPIC','MedChart','BestMED','FRED Dispense'];
 const eS=()=>S.e||(S.e={});
-const pubLeft=()=>PUB.filter(p=>!eS()[p.id]);
+/* which company types can post shifts is still to confirm with Locumate: here Community Pharmacy */
+const eShifts=()=>S.f.ctype==='Community Pharmacy';
+const coLeft=()=>ECO.filter(id=>!eS()[id]);
 const epl=n=>`${n} item${n===1?'':'s'}`;
+const eIt=id=>Object.assign({id},EIT[id]);
+const pubLeft=()=>eS().mob?[]:[eIt('mob')];
+const shiftMissing=()=>[...(eS().mob?[]:['mob']),...coLeft()];
 function companyDone(){if(!check(['cname']))return;if(!S.f.ctype){S.err=S.err||{};S.err.ctype='Choose your company type';return render();}
   if(S.f.ctype==='Hospital Pharmacy'&&!S.f.csub){S.err=S.err||{};S.err.csub='Choose a sub type';return render();}
-  const keep={f:S.f,logo:S.logo};S=fresh();Object.assign(S,keep);S.e={};S.scen='signup';S.stack=['ehome'];S.anim=true;setTimeout(eLoading,0);render();toast("You're signed up");}
+  const keep={f:S.f,logo:S.logo};S=fresh();Object.assign(S,keep);S.e={};S.scen='signup';S.etabK=eShifts()?'shifts':'jobs';S.stack=['ehome'];S.anim=true;setTimeout(eLoading,0);render();toast("You're signed up");}
 function eLoading(){S.homeLoad=true;if(cur()==='ehome'&&!S.sheet)render();setTimeout(()=>{S.homeLoad=false;if(cur()==='ehome'&&!S.sheet)render();},1200);}
-function createVacancy(){if(pubLeft().length)return openSheet('epub');toast('Creating a vacancy is not part of this prototype');}
-function startPub(id){S.sheet=null;S.pubFlow=true;const p=id?PUB.find(x=>x.id===id):pubLeft()[0];S.err={};S.stack.push({abn:'eabn',addr:'eaddr',mob:'emob'}[p.id]);render();}
-function pubDone(id){eS()[id]=true;S.err={};const n=pubLeft()[0];
-  if(n&&S.pubFlow){S.stack.pop();S.stack.push({abn:'eabn',addr:'eaddr',mob:'emob'}[n.id]);return render();}
-  S.stack=['ehome'];S.sheet=null;const done=!pubLeft().length;S.pubFlow=false;render();toast(done?'Ready to publish. Create your first vacancy.':'Saved');}
-function abnSave(){if(!check(['abn']))return;pubDone('abn');}
-function addrSave(){if(!(S.f.addr||'').trim()){S.addrOpen=true;render();const i=document.getElementById('addr');if(i)i.focus();return;}S.addrOpen=false;pubDone('addr');}
+function eToHome(t){S.alert=null;S.sheet=null;S.run=null;S.err={};S.stack=['ehome'];render();if(t)toast(t);}
+/* post a job: needs only the mobile number (Locumate, 17 Dec) */
+function postJob(){if(!eS().mob)return openSheet('epub');toast('Posting a job is not part of this prototype');}
+/* post a shift: needs every company detail, then our check */
+function postShift(){const e=eS();if(e.attn)return startRun('fix',['abn']);if(!e.review){if(shiftMissing().length)return openSheet('eshift');}
+  if(!e.ver)return openSheet('erev');toast('Posting a shift is not part of this prototype');}
+function startRun(mode,list,from){S.sheet=null;S.err={};S.run={mode,list,i:Math.max(0,list.indexOf(from||list[0]))};S.stack.push('e'+list[S.run.i]);render();}
+function runNext(id,skip){if(!skip)eS()[id]=true;const r=S.run;S.err={};
+  if(!r){return eToHome('Saved');}
+  r.i++;if(r.i<r.list.length){S.sheet=null;S.stack.pop();S.stack.push('e'+r.list[r.i]);return render();}
+  const m=r.mode;S.run=null;
+  if(m==='mob'){S.justReady=true;return eToHome('You can post jobs now.');}
+  if(m==='opt')return eToHome(skip&&!ECO.some(x=>eS()[x])?'':'Saved to your company profile');
+  if(m==='fix'){eS().attn=false;return eToHome('ABN sent for review');}
+  eS().review=true;S.sheet=null;S.stack=['ehome','echeck'];render();}
+const pubDone=id=>{clearInterval(timerT);S.sheet=null;runNext(id);};
+function runClose(){if(S.run&&(S.run.mode==='shift'||S.run.mode==='fix')){S.alert='eunsaved';return render();}eToHome();}
+const runHdr=()=>{const r=S.run;if(!r||r.mode==='mob'||r.list.length<2)return header({close:true,title:r&&r.mode==='mob'?'Post a job':''}).replace('closeForm()','runClose()');
+  return header({close:true,step:r.i+1,steps:r.list.length}).replace('closeForm()','runClose()');};
+const runFoot=(id,on)=>{const r=S.run,last=!r||r.i===r.list.length-1;
+  if(r&&(r.mode==='shift'||r.mode==='fix'))return btn(last?'Send for review':'Continue','primary',on);
+  return btn(last?'Finish':'Continue','primary',on)+btn('Skip','text',`runNext('${id}',true)`);};
+function abnSave(){if(!check(['abn']))return;runNext('abn');}
+function addrSave(){if(!(S.f.addr||'').trim()){S.addrOpen=true;render();const i=document.getElementById('addr');if(i)i.focus();return;}S.addrOpen=false;runNext('addr');}
 function emobSend(){if(!check(['emob']))return;S.otp='';openSheet('esms');startTimer();}
-function startOpt(id){S.sheet=null;S.optFlow=true;S.err={};S.stack.push('e'+id);render();}
-function optNext(id,skip){if(!skip)eS()[id]=true;const i=EOPT.findIndex(o=>o.id===id);const n=EOPT.slice(i+1).find(o=>!eS()[o.id]);
-  if(n&&S.optFlow){S.stack.pop();S.stack.push('e'+n.id);return render();}
-  S.optFlow=false;S.stack=['ehome'];render();if(!skip)toast('Saved to your company profile');}
-function contSave(){if(!check(['cpname','cpphone']))return;optNext('cont');}
+function contSave(){const sh=S.run&&S.run.mode==='shift';if(!check(sh?['cpname','cpphone','bemail']:['cpname','cpphone']))return;runNext('cont');}
 function emmTg(x){const a=S.f.emm||[];S.f.emm=a.includes(x)?a.filter(y=>y!==x):[...a,x];render();}
 function emmListHTML(){const sel=S.f.emm||[],q=(S.emq||'').trim().toLowerCase();
   if(q){const r=EMM.filter(x=>x.toLowerCase().includes(q));return `<div class="sr" aria-live="polite">${r.length} results</div>${r.length?`<div class="cklist">${r.map(x=>ck(sel.includes(x),esc(x),`emmTg('${esc(x)}')`)).join('')}</div>`:noRes('No systems found',"sClear('emq')")}`;}
   return `<div class="overline">All systems</div><div class="cklist">${EMM.map(x=>ck(sel.includes(x),esc(x),`emmTg('${esc(x)}')`)).join('')}</div><div style="height:24px"></div>`;}
 function emmList(){const el=document.getElementById('emmList');if(el)el.innerHTML=emmListHTML();}
-const optStep=id=>EOPT.findIndex(o=>o.id===id)+1;
-const optFoot=(id,on)=>{const last=optStep(id)===3;return btn(last?'Finish':'Continue','primary',on)+btn('Skip','text',`optNext('${id}',true)`);};
-const etabs=a=>`<div class="tabs"><div class="tr">${[0,2].map((i,j)=>`<div class="${j===a?'on':''}" style="width:201px" onclick="${j===a?'':j?'soon()':"S.stack=['ehome'];render()"}"><svg width="24" height="24" viewBox="0 0 24 24">${TABI[i]}</svg>${TAB[i][0]}</div>`).join('')}</div></div>`;
-const ETAB=[['Jobs','No vacancies yet','Create a vacancy and professionals near you can apply.',1],['Applicants','No applicants yet','People who apply to your vacancies will show here.',0],['Previous jobs','No previous jobs','Filled and closed vacancies will show here.',0]];
+/* tab bars: jobs only = Job Board / My Profile; jobs and shifts = Shifts / Job Board / Calendar / Chat / My Profile */
+const ETI={shifts:'<path fill="white" d="M11 2.5a8.5 8.5 0 0 1 6.72 13.7l3.54 3.54a1.05 1.05 0 0 1-1.49 1.49l-3.53-3.54A8.5 8.5 0 1 1 11 2.5Z"/>',
+  cal:'<path fill="white" d="M7.5 2a1 1 0 0 1 1 1v1h7V3a1 1 0 1 1 2 0v1H19a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3h1.5V3a1 1 0 0 1 1-1ZM4 10v9a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-9H4Z"/>',
+  chat:'<path fill="white" d="M12 3c5.52 0 10 3.86 10 8.62s-4.48 8.63-10 8.63c-1.1 0-2.17-.15-3.17-.44l-3.68 1.6a.6.6 0 0 1-.82-.68l.62-3.1C3.15 16.08 2 13.95 2 11.62 2 6.86 6.48 3 12 3Z"/>'};
+const etabs=k=>{if(!eShifts())return `<div class="tabs"><div class="tr">${[0,2].map((i,j)=>`<div class="${j===(k==='profile'?1:0)?'on':''}" style="flex:1 1 0;width:auto" onclick="${j?'soon()':"S.stack=['ehome'];render()"}"><svg width="24" height="24" viewBox="0 0 24 24">${TABI[i]}</svg>${TAB[i][0]}</div>`).join('')}</div></div>`;
+  const T=[['shifts','Shifts',ETI.shifts,"S.etabK='shifts';S.etab=0;S.stack=['ehome'];render()"],['jobs','Job Board',TABI[0],"S.etabK='jobs';S.etab=0;S.stack=['ehome'];render()"],['cal','Calendar',ETI.cal,'soon()'],['chat','Chat',ETI.chat,'soon()'],['profile','My Profile',TABI[2],'soon()']];
+  return `<div class="tabs"><div class="tr">${T.map(([id,t,ic,on])=>`<div class="${id===k?'on':''}" style="flex:1 1 0;width:auto" onclick="${id===k?'':on}"><svg width="24" height="24" viewBox="0 0 24 24">${ic}</svg>${t}</div>`).join('')}</div></div>`;};
+const ETAB={jobs:[['Jobs','No jobs yet','Post a job and professionals near you can apply.','Post a job','postJob()'],['Applicants','No applicants yet','People who apply to your jobs will show here.'],['Previous jobs','No previous jobs','Filled and closed jobs will show here.']],
+  shifts:[['Shifts','No shifts yet','Post a shift and professionals near you can apply.','Post a shift','postShift()'],['Applicants','No applicants yet','People who apply to your shifts will show here.'],['Previous shifts','No previous shifts','Filled and closed shifts will show here.']]};
 V.company=()=>`${status()}${header({step:3})}<div class="scroll stack" style="--tg:36px">
-  <div style="margin-bottom:12px">${titleBlock('About your company','Pharmacy professionals see this on your vacancies.',3)}</div>
+  <div style="margin-bottom:12px">${titleBlock('About your company','Professionals see this on everything you post.',3)}</div>
   <div class="ava-row"><div class="ava${S.logo?' on':''}">${S.logo?'SH':IC.cam}</div><div style="flex:1;min-width:0"><div class="t">Company logo</div><div class="s">Optional</div></div>${btn(S.logo?'Change':'Add photo','secondary small',"openSheet('elogo')")}</div>
   ${sinput('Company name *','cname',SUG.cname='Sunrise Hospital Pharmacy','','text','')}
   ${selBox('Company type *',S.f.ctype||'',"openSheet('pick',{key:'ctype',title:'Company type',list:'CTYPES'})")}${(S.err||{}).ctype&&!S.f.ctype?`<span class="errtxt">${S.err.ctype}</span>`:''}
   ${S.f.ctype==='Hospital Pharmacy'?selBox('Sub type *',S.f.csub||'',"openSheet('pick',{key:'csub',title:'Sub type',list:'CSUBS'})")+((S.err||{}).csub&&!S.f.csub?`<span class="errtxt">${S.err.csub}</span>`:''):''}
   </div><div class="foot">${btn('Finish','primary','companyDone()')}</div>`;
-V.ehome=()=>{const L=pubLeft(),n=L.length,t=S.etab||0,T=ETAB[t];let card='';
-  if(n){const p=L[0];card=homeCard({h:'Finish your account setup',seg:segs(6-n,6),sub:`${epl(n)} left before you can publish`,t:p.t,s:'Needed to publish',a:p.a,ic:p.ic,on:`startPub('${p.id}')`}).replace("go('all')","go('eall')");}
-  else if(!S.hideAllSet)card=`<div class="scard allset"><svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#34C759"/><path d="M9.33325 16.2632L13.619 21L22.6666 11" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="tx"><b>You're all set</b><div class="sub">You can publish vacancies.</div></div><button class="xp" aria-label="Close" onclick="S.hideAllSet=true;render()">${IC.x}</button></div>`;
-  return `${status()}${hdrHome()}<div class="scroll home"><div class="hstack">${card}
-  <div class="shifts"><div class="shead"><div class="tsearch"><div class="trow"><b>My Jobs</b><button class="ibtn" aria-label="Filters" onclick="soon()">${IC.filter}</button></div>
-  <div class="chips etabs" role="tablist">${ETAB.map((x,i)=>`<button class="chip ${i===t?'on':''}" role="tab" aria-selected="${i===t}" onclick="S.etab=${i};render()">${x[0]}</button>`).join('')}</div>
-  <div class="srch"><div class="srch-f">${IC.search}<input type="search" placeholder="Search your jobs" aria-label="Search your jobs" autocomplete="off"></div></div></div></div>
-  ${S.homeLoad?`<div class="cards" aria-busy="true" aria-label="Loading jobs">${skCard()}${skCard()}</div>`:`<div class="empty"><img src="${A['ill-checklist']}" width="148" height="148" alt=""><div class="et"><b>${T[1]}</b><span>${T[2]}</span></div>${T[3]?`<button class="link" onclick="createVacancy()">Create a vacancy</button>`:''}</div>`}
-  </div></div></div>${etabs(0)}`;};
-V.eall=()=>{const L=pubLeft(),n=L.length,o=EOPT.filter(x=>!eS()[x.id]),d=EOPT.filter(x=>eS()[x.id]),pd=PUB.filter(x=>eS()[x.id]);
+const allSetCard=sub=>S.hideAllSet?'':`<div class="scard allset"><svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#34C759"/><path d="M9.33325 16.2632L13.619 21L22.6666 11" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="tx"><b>You're all set</b><div class="sub">${sub}</div></div><button class="xp" aria-label="Close" onclick="S.hideAllSet=true;render()">${IC.x}</button></div>`;
+const revCard=()=>`<div class="scard allset" role="status"><svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#0F3EB2"/><circle cx="16" cy="16" r="7" stroke="#fff" stroke-width="1.5"/><path d="M16 12.5V16l2.5 1.6" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/></svg><div class="tx"><b>We're checking your details</b><div class="sub">Usually within 1 business day. We'll let you know when you're verified.</div></div></div>`;
+function eCard(){const e=eS(),sh=eShifts(),cl=coLeft();
+  const c=o=>homeCard(o).replace("go('all')","go('eall')");
+  if(!e.mob){const m=eIt('mob');return c({h:'Finish your account setup',seg:sh?segs(1,6):segs(3,4),sub:'1 item left before you can post jobs',t:m.t,s:'Needed to post jobs',a:'Verify',ic:'phone',on:"startRun('mob',['mob'])"});}
+  if(!sh)return allSetCard('You can post jobs.');
+  if(e.attn)return c({h:'Your ABN needs attention',sub:"We couldn't verify this ABN. Check the number and try again.",t:'ABN',s:'Not found on the ABR',a:'Re-enter',ic:'doc',on:"startRun('fix',['abn'])"});
+  if(!e.review&&cl.length){const p=eIt(cl[0]);return c({h:'Finish your account setup',seg:segs(Math.min(6,7-cl.length),6),sub:`${epl(cl.length)} left before you can post shifts`,t:p.t,s:'Needed to post shifts',a:p.a,ic:p.ic,on:`startRun('shift',coLeft())`});}
+  if(!e.ver)return revCard();
+  return allSetCard('You can post shifts and jobs.');}
+V.ehome=()=>{const k=eShifts()?(S.etabK||'shifts'):'jobs',TB=ETAB[k==='shifts'?'shifts':'jobs'],t=S.etab||0,T=TB[t];
+  return `${status()}${hdrHome()}<div class="scroll home"><div class="hstack">${eCard()}
+  <div class="shifts"><div class="shead"><div class="tsearch"><div class="trow"><b>${k==='shifts'?'My Shifts':'My Jobs'}</b><button class="ibtn" aria-label="Filters" onclick="soon()">${IC.filter}</button></div>
+  <div class="chips etabs" role="tablist">${TB.map((x,i)=>`<button class="chip ${i===t?'on':''}" role="tab" aria-selected="${i===t}" onclick="S.etab=${i};render()">${x[0]}</button>`).join('')}</div>
+  <div class="srch"><div class="srch-f">${IC.search}<input type="search" placeholder="Search your ${k==='shifts'?'shifts':'jobs'}" aria-label="Search your ${k==='shifts'?'shifts':'jobs'}" autocomplete="off"></div></div></div></div>
+  ${S.homeLoad?`<div class="cards" aria-busy="true" aria-label="Loading">${skCard()}${skCard()}</div>`:`<div class="empty"><img src="${A['ill-checklist']}" width="148" height="148" alt=""><div class="et"><b>${T[1]}</b><span>${T[2]}</span></div>${T[3]?btn(T[3],'primary small',T[4]):''}</div>`}
+  </div></div></div>${etabs(k)}`;};
+const eRow=(id,o)=>{const x=eIt(id);return row(Object.assign({t:x.t,s:x.ls||x.s,ic:x.ic},o));};
+const coDone=()=>row({t:'Company details',s:esc((S.f.cname||'Sunrise Hospital Pharmacy')+' · '+(S.f.csub||S.f.ctype||'Public hospital')),ic:'brief',tagL:'Done',on:"soon()"});
+V.eall=()=>{const e=eS(),sh=eShifts(),cl=coLeft();
+  if(!sh){const o=cl,d=ECO.filter(x=>e[x]),n=e.mob?0:1;
+    return `${status()}${header({title:'Account setup'})}<div class="scroll stack">
+    <div style="margin-bottom:12px">${titleBlock(n?'1 item left':"You're all set",n?'Add your mobile number to post jobs.':'You can post jobs.')}</div>
+    ${n?`<div class="overline">To post jobs</div><div class="stack tight">${eRow('mob',{tagL:'Verify',tagK:'required',on:"startRun('mob',['mob'])"})}</div>`:''}
+    ${o.length?`<div class="overline">Your company · optional</div><div class="stack tight">${o.map(x=>eRow(x,{tagL:'Add',tagK:'neutral',on:`startRun('opt',coLeft(),'${x}')`})).join('')}</div>`:''}
+    <div class="overline">Done</div><div class="stack tight">${coDone()}${[...(e.mob?['mob']:[]),...d].map(x=>eRow(x,{tagL:'Done',chev:false})).join('')}</div></div>`;}
+  const rev=e.review&&!e.ver,n=(e.mob?0:1)+(e.review?0:cl.length);
+  const title=e.ver?"You're all set":rev?"We're checking your details":`${epl(n)} left`;
+  const sub=e.ver?'You can post shifts and jobs.':rev?'Usually within 1 business day. You can post jobs meanwhile.':!e.mob?`Add your mobile number to post jobs.${cl.length?` Then finish ${epl(cl.length)} to post shifts.`:''}`:`Finish ${epl(cl.length)} to post shifts.`;
+  const shRow=id=>{const x=eIt(id),s=id==='abn'&&S.f.abn&&e[id]?esc(S.f.abn):id==='cont'?x.ss:(x.ls||x.s);
+    if(e.attn&&id==='abn')return row({t:x.t,s:'Not found on the ABR',ic:x.ic,tagL:'Re-enter',tagK:'required',on:"startRun('fix',['abn'])"});
+    if(e.review&&!e.ver&&(id==='abn'||id==='addr'))return row({t:x.t,s,ic:x.ic,tagL:'In review',chev:false});
+    if(e[id])return row({t:x.t,s,ic:x.ic,tagL:'Done',chev:false});
+    return row({t:x.t,s,ic:x.ic,tagL:'Add',tagK:'required',on:`startRun('shift',coLeft(),'${id}')`});};
   return `${status()}${header({title:'Account setup'})}<div class="scroll stack">
-  <div style="margin-bottom:12px">${titleBlock(n?`${epl(n)} left`:"You're all set",n?`Add your ${L.map(x=>x.id==='abn'?'ABN':x.id==='addr'?'address':'mobile number').join(', ').replace(/, ([^,]*)$/,' and $1')} to publish vacancies.`:'You can publish vacancies.')}</div>
-  ${n?`<div class="overline">To publish</div><div class="stack tight">${L.map(p=>row({t:p.t,s:p.ls,ic:p.ic,tagL:p.a,tagK:'required',on:`S.pubFlow=false;startPub('${p.id}')`})).join('')}</div>`:''}
-  ${o.length?`<div class="overline">Your company · optional</div><div class="stack tight">${o.map(x=>row({t:x.t,s:x.s,ic:x.ic,tagL:'Add',tagK:'neutral',on:`startOpt('${x.id}')`})).join('')}</div>`:''}
-  <div class="overline">Done</div><div class="stack tight">${row({t:'Company details',s:esc((S.f.cname||'Sunrise Hospital Pharmacy')+' · '+(S.f.csub||S.f.ctype||'Public hospital')),ic:'brief',tagL:'Done',on:"soon()"})}${[...pd,...d].map(x=>row({t:x.t,s:x.ls||x.s,ic:x.ic,tagL:'Done',chev:false})).join('')}</div>
-  </div>`;};
-const pubHdr=()=>header({close:true,title:'Before you publish'}).replace('closeForm()',"S.pubFlow=false;S.stack=['ehome'];render()");
-V.eabn=()=>`${status()}${pubHdr()}<div class="scroll stack" style="--tg:24px">
+  <div style="margin-bottom:12px">${titleBlock(title,sub)}</div>
+  <div class="overline">To post jobs</div><div class="stack tight">${e.mob?row({t:'Mobile number',s:esc(S.f.emob||'+61 412 345 678'),ic:'phone',tagL:'Done',chev:false}):eRow('mob',{tagL:'Verify',tagK:'required',on:"startRun('mob',['mob'])"})}</div>
+  <div class="overline">To post shifts · checked within 1 business day</div><div class="stack tight">${ECO.map(shRow).join('')}</div>
+  <div class="overline">Done</div><div class="stack tight">${coDone()}</div></div>`;};
+V.echeck=()=>`${status()}<div class="scroll stack" style="padding-top:20px;gap:12px">
+  <div class="st">${ill('shield')}<h2>We're checking your details</h2><p>Our team checks your ABN and business address. This usually takes up to 1 business day.</p></div>
+  <div class="overline" style="margin:0 0 -12px">What we check</div><div class="stack tight">${row({t:'ABN',s:esc(S.f.abn||'51 824 753 556'),ic:'doc',tagL:'In review',chev:false})}${row({t:'Business address',s:esc(S.f.addr||'Shop 3, 82 Hall St, Bondi Beach NSW 2026'),ic:'pin',tagL:'In review',chev:false})}</div>
+  <p class="small-note">We'll send you a notification when you're verified. Meanwhile, you can post jobs.</p>
+  </div><div class="foot">${btn('Turn on notifications','primary',"S.alert='eperm';render()")}${btn('Not now','text','eToHome()')}</div>`;
+V.eabn=()=>`${status()}${runHdr()}<div class="scroll stack" style="--tg:24px">
   <div style="margin-bottom:12px">${titleBlock('ABN','Your Australian Business Number. We check it with the Australian Business Register.')}</div>
   ${sinput('ABN *','abn',SUG.abn='51 824 753 556','11 digits, like 51 824 753 556','text','')}
-  </div><div class="foot">${btn('Continue','primary','abnSave()')}</div>`;
-V.eaddr=()=>`${eAddrList()||''}${status()}${pubHdr()}<div class="scroll stack" style="--tg:24px">
+  </div><div class="foot">${runFoot('abn','abnSave()')}</div>`;
+V.eaddr=()=>`${eAddrList()||''}${status()}${runHdr()}<div class="scroll stack" style="--tg:24px">
   <div style="margin-bottom:12px">${titleBlock('Business address','Where professionals will come to work.')}</div>
   ${addrField().replace('City and state *','Address *').replace('Start typing your suburb or city','Start typing the address')}
   ${sinput('Unit or shop number','eunit',SUG.eunit='Shop 12','','text','')}
-  </div><div class="foot">${btn('Continue','primary','addrSave()')}</div>`;
-V.emob=()=>`${status()}${pubHdr()}<div class="scroll stack" style="--tg:24px">
-  <div style="margin-bottom:12px">${titleBlock('Mobile number',"Professionals and Locumate use it to reach you about your vacancies. We'll text you a code to confirm it.")}</div>
+  </div><div class="foot">${runFoot('addr','addrSave()')}</div>`;
+V.emob=()=>`${status()}${runHdr()}<div class="scroll stack" style="--tg:24px">
+  <div style="margin-bottom:12px">${titleBlock('Mobile number',"Professionals and Locumate use it to contact you. We'll text you a code to confirm it.")}</div>
   ${sinput('Mobile number *','emob',SUG.emob='+61 412 345 678','','tel','From My Card')}
   </div><div class="foot">${btn('Send code','primary','emobSend()')}</div>`;
-const optHdr=id=>header({close:true,step:optStep(id),steps:3}).replace('closeForm()',"S.optFlow=false;S.stack=['ehome'];render()");
-V.econt=()=>`${status()}${optHdr('cont')}<div class="scroll stack" style="--tg:24px">
-  <div style="margin-bottom:12px">${titleBlock('Contacts for professionals','We share them only with professionals who confirm a booking.')}</div>
-  ${sinput('Contact name *','cpname',SUG.cpname='Maria Chen','','text','')}${sinput('Contact phone *','cpphone',SUG.cpphone='+61 412 345 678','','tel','')}
-  </div><div class="foot">${optFoot('cont','contSave()')}</div>`;
-V.eemm=()=>{const sel=S.f.emm||[];return `${status()}${optHdr('emm')}<div class="scroll stack" style="--tg:24px">
+V.econt=()=>{const sh=S.run&&S.run.mode==='shift';return `${status()}${runHdr()}<div class="scroll stack" style="--tg:24px">
+  <div style="margin-bottom:12px">${sh?titleBlock('Contacts and billing','We share contacts only with professionals who confirm a booking.'):titleBlock('Contacts for professionals','We share them only with professionals who confirm a booking.')}</div>
+  ${sinput(sh?'Main contact name *':'Contact name *','cpname',SUG.cpname='Maria Chen','','text','')}${sinput(sh?'Main contact phone *':'Contact phone *','cpphone',SUG.cpphone='+61 412 345 678','','tel','')}
+  ${sh?sinput('Billing email *','bemail',SUG.bemail='accounts@bondibeachpharmacy.com.au','We send invoices for booked shifts here','email','')+sinput('Second contact name','cp2name','','','text','')+sinput('Second contact phone','cp2phone','','','tel',''):''}
+  </div><div class="foot">${runFoot('cont','contSave()')}</div>`;};
+V.eemm=()=>{const sel=S.f.emm||[];return `${status()}${runHdr()}<div class="scroll stack" style="--tg:24px">
   <div style="margin-bottom:12px">${titleBlock('EMM software','Electronic medication management systems you use.')}</div>
   ${selBox(sel.length?`EMM software · ${sel.length} selected`:'EMM software',sel.join(', '),"openSheet('eemmpick')")}
-  </div><div class="foot">${optFoot('emm',"optNext('emm')")}</div>`;};
-V.eadc=()=>`${status()}${optHdr('adc')}<div class="scroll stack" style="--tg:24px">
+  </div><div class="foot">${runFoot('emm',"runNext('emm')")}</div>`;};
+V.eadc=()=>`${status()}${runHdr()}<div class="scroll stack" style="--tg:24px">
   <div style="margin-bottom:12px">${titleBlock('Dispensing cabinets','Automated dispensing cabinets (ADC) you use.')}</div>
   ${selBox('Cabinet',S.f.adc||'',"openSheet('pick',{key:'adc',title:'Cabinet',list:'ADC'})")}
-  </div><div class="foot">${optFoot('adc',"optNext('adc')")}</div>`;
+  </div><div class="foot">${runFoot('adc',"runNext('adc')")}</div>`;
+const ALE={eunsaved:()=>`<div class="alert uns"><div class="ab"><b>Finish your details later?</b><span>We'll keep what you've entered on this phone. You can send it once you fill in all required fields.</span></div><button class="b" onclick="eToHome('Draft saved on this phone')">Save draft</button><button class="red" onclick="eToHome()">Discard</button><button onclick="alertKeep()">Keep editing</button></div>`,
+  eperm:()=>`<div class="alert"><div class="ab"><b>“Locumate” Would Like to Send You Notifications</b><span>Notifications may include alerts, sounds and icon badges. These can be configured in Settings.</span></div><div class="row2"><button onclick="eToHome()">Don't Allow</button><button class="b" onclick="eToHome('Notifications on')">Allow</button></div></div>`};
 const eKey=(c,sh)=>{
   if(c==='role'&&S.acct==='Employer')return 'erole';
   if(c==='company'){if(sh==='pick')return S.sheet.key==='ctype'?'ctype':'csub';if(sh==='elogo')return 'elogo';return 'company';}
-  if(c==='ehome'){if(sh==='epub')return 'ePub';if(S.homeLoad)return 'eLoad';if(!pubLeft().length)return S.justReady?'eReady':'eSet';return ['eHome','eApps','ePrev'][S.etab||0];}
-  if(c==='eall')return 'eAll';
-  if(c==='eabn')return (S.err||{}).abn?'eAbnErr':'eAbn';
-  if(c==='eaddr')return 'eAddr';
+  const r=S.run,shf=r&&(r.mode==='shift'||r.mode==='fix'),e=eS();
+  if(S.alert==='eunsaved')return 'sLeave';
+  if(c==='ehome'){if(sh==='epub')return 'ePub';if(sh==='eshift')return 'sPub';if(sh==='erev')return 'sRevSheet';if(S.homeLoad)return 'eLoad';
+    if(!eShifts()){if(!e.mob)return ['eHome','eApps','ePrev'][S.etab||0];return S.justReady?'eReady':'eSet';}
+    if((S.etabK||'shifts')==='jobs')return 'sJobs';if(!e.mob)return 'sHome';if(e.attn)return 'sAttn';if(!e.review)return 'sMobDone';return e.ver?'sSet':'sRev';}
+  if(c==='eall')return eShifts()?(e.review&&!e.ver?'sAllRev':'sAll'):'eAll';
+  if(c==='echeck')return 'sCheck';
+  if(c==='eabn')return (S.err||{}).abn?'eAbnErr':shf?'sAbn':'eAbn';
+  if(c==='eaddr')return shf?'sAddr':'eAddr';
   if(c==='emob')return sh==='esms'?'eSms':'eMob';
-  if(c==='econt')return 'eCont';
-  if(c==='eemm')return sh==='eemmpick'?'eEmmPick':'eEmm';
-  if(c==='eadc')return sh==='pick'?'eAdcPick':'eAdc';
+  if(c==='econt')return shf?'sCont':'eCont';
+  if(c==='eemm')return sh==='eemmpick'?'eEmmPick':shf?'sEmm':'eEmm';
+  if(c==='eadc')return sh==='pick'?'eAdcPick':shf?'sAdc':'eAdc';
   return null;};
-const eHomeAt=(o)=>{S=fresh();S.scen=o.scen||'signup';S.acct='Employer';S.f=Object.assign({cname:'Sunrise Hospital Pharmacy',ctype:'Hospital Pharmacy',csub:'Public hospital'},o.f||{});S.e=Object.assign({},o.e||{});S.etab=o.tab||0;S.stack=['ehome'];};
-const ALLPUB={abn:true,addr:true,mob:true};
+const HOSP={cname:'Sunrise Hospital Pharmacy',ctype:'Hospital Pharmacy',csub:'Public hospital'},COMM={cname:'Bondi Beach Pharmacy',ctype:'Community Pharmacy'};
+const eHomeAt=(o)=>{S=fresh();S.scen=o.scen||'signup';S.acct='Employer';S.f=Object.assign({},o.shifts?COMM:HOSP,o.f||{});S.e=Object.assign({},o.e||{});S.etab=o.tab||0;S.etabK=o.shifts?(o.tabK||'shifts'):'jobs';S.stack=['ehome'];};
+const MOB={mob:true},ALLCO={mob:true,abn:true,addr:true,cont:true,emm:true,adc:true};
+const runAt=(o,mode,list,id,f)=>{eHomeAt(o);S.run={mode,list,i:list.indexOf(id)};Object.assign(S.f,f||{});S.stack.push('e'+id);};
+const SF={abn:'51 824 753 556',addr:'Shop 3, 82 Hall St, Bondi Beach NSW 2026',emob:'+61 412 345 678'};
 GD={mode:'emp',prof:{init:'OB',name:'Olivia Bennett',role:'Pharmacist · Sydney NSW',skills:['Dispensing','Vaccinations'],ph:GPH.ob}};
 function guideDone(){S.sheet=null;S.stack.push('account');S.anim=true;render();}
 const EJ={guide1:()=>{EJ.erole();S.stack.push('guide');S.gi=0;},guide2:()=>{EJ.erole();S.stack.push('guide');S.gi=1;},guide3:()=>{EJ.erole();S.stack.push('guide');S.gi=2;},
   erole:()=>{S=fresh();S.scen='signup';S.acct='Employer';S.stack=['welcome','role'];},
-  company:()=>{S=fresh();S.scen='signup';S.acct='Employer';S.stack=['welcome','role','account','company'];S.f.cname='Sunrise Hospital Pharmacy';S.f.ctype='Hospital Pharmacy';S.f.csub='Public hospital';},
+  company:()=>{S=fresh();S.scen='signup';S.acct='Employer';S.stack=['welcome','role','account','company'];Object.assign(S.f,HOSP);},
   ctype:()=>{EJ.company();S.sheet={name:'pick',key:'ctype',title:'Company type',list:'CTYPES'};},
   csub:()=>{EJ.company();S.sheet={name:'pick',key:'csub',title:'Sub type',list:'CSUBS'};},
   elogo:()=>{EJ.company();S.sheet={name:'elogo'};},
+  /* jobs only */
   eLoad:()=>{eHomeAt({});S.homeLoad=true;},
   eHome:()=>{eHomeAt({});},eApps:()=>{eHomeAt({tab:1});},ePrev:()=>{eHomeAt({tab:2});},
   eAll:()=>{eHomeAt({});S.stack.push('eall');},
-  eSet:()=>{eHomeAt({e:ALLPUB});},
+  eSet:()=>{eHomeAt({e:MOB});},
   ePub:()=>{eHomeAt({scen:'later'});S.sheet={name:'epub'};},
-  eAbn:()=>{eHomeAt({scen:'later'});S.pubFlow=true;S.stack.push('eabn');S.f.abn='51 824 753 556';},
-  eAbnErr:()=>{eHomeAt({scen:'later'});S.pubFlow=true;S.stack.push('eabn');S.f.abn='51 824 753 557';S.err={abn:"We couldn't find this ABN. Check the number and try again."};},
-  eAddr:()=>{eHomeAt({scen:'later',e:{abn:true}});S.pubFlow=true;S.stack.push('eaddr');S.f.addr='Swanston St';S.addrOpen=true;},
-  eMob:()=>{eHomeAt({scen:'later',e:{abn:true,addr:true}});S.pubFlow=true;S.stack.push('emob');S.f.emob='+61 412 345 678';},
+  eMob:()=>{runAt({scen:'later'},'mob',['mob'],'mob',{emob:SF.emob});},
   eSms:()=>{EJ.eMob();S.otp='491';S.sheet={name:'esms'};startTimer();},
-  eReady:()=>{eHomeAt({scen:'later',e:ALLPUB});S.justReady=true;setTimeout(()=>toast('Ready to publish. Create your first vacancy.'),50);},
-  eCont:()=>{eHomeAt({scen:'verified',e:ALLPUB});S.optFlow=true;S.stack.push('econt');S.f.cpname='Maria Chen';S.f.cpphone='+61 412 345 678';},
-  eEmm:()=>{eHomeAt({scen:'verified',e:Object.assign({cont:true},ALLPUB)});S.optFlow=true;S.stack.push('eemm');S.f.emm=['EPIC','MedChart'];},
+  eReady:()=>{eHomeAt({scen:'later',e:MOB});S.justReady=true;setTimeout(()=>toast('You can post jobs now.'),50);},
+  eAbn:()=>{runAt({scen:'verified',e:MOB},'opt',ECO,'abn',{abn:SF.abn});},
+  eAbnErr:()=>{runAt({scen:'verified',e:MOB},'opt',ECO,'abn',{abn:'51 824 753 557'});S.err={abn:"We couldn't find this ABN. Check the number and try again."};},
+  eAddr:()=>{runAt({scen:'verified',e:Object.assign({abn:true},MOB)},'opt',ECO,'addr',{addr:'Swanston St'});S.addrOpen=true;},
+  eCont:()=>{runAt({scen:'verified',e:Object.assign({abn:true,addr:true},MOB)},'opt',ECO,'cont',{cpname:'Maria Chen',cpphone:'+61 412 345 678'});},
+  eEmm:()=>{runAt({scen:'verified',e:Object.assign({abn:true,addr:true,cont:true},MOB)},'opt',ECO,'emm',{emm:['EPIC','MedChart']});},
   eEmmPick:()=>{EJ.eEmm();S.sheet={name:'eemmpick'};},
-  eAdc:()=>{eHomeAt({scen:'verified',e:Object.assign({cont:true,emm:true},ALLPUB)});S.optFlow=true;S.stack.push('eadc');S.f.adc='Omnicell';},
-  eAdcPick:()=>{EJ.eAdc();S.sheet={name:'pick',key:'adc',title:'Cabinet',list:'ADC'};}};
+  eAdc:()=>{runAt({scen:'verified',e:Object.assign({abn:true,addr:true,cont:true,emm:true},MOB)},'opt',ECO,'adc',{adc:'Omnicell'});},
+  eAdcPick:()=>{EJ.eAdc();S.sheet={name:'pick',key:'adc',title:'Cabinet',list:'ADC'};},
+  /* jobs and shifts */
+  sHome:()=>{eHomeAt({scen:'shifts',shifts:true});},
+  sJobs:()=>{eHomeAt({scen:'shifts',shifts:true,tabK:'jobs'});},
+  sAll:()=>{eHomeAt({scen:'shifts',shifts:true});S.stack.push('eall');},
+  sMobDone:()=>{eHomeAt({scen:'shifts',shifts:true,e:MOB});},
+  sPub:()=>{eHomeAt({scen:'shifts',shifts:true,e:MOB});S.sheet={name:'eshift'};},
+  sAbn:()=>{runAt({scen:'shifts',shifts:true,e:MOB},'shift',ECO,'abn',{abn:SF.abn});},
+  sAddr:()=>{runAt({scen:'shifts',shifts:true,e:Object.assign({abn:true},MOB)},'shift',ECO,'addr',{abn:SF.abn,addr:'Swanston St'});S.addrOpen=true;},
+  sCont:()=>{runAt({scen:'shifts',shifts:true,e:Object.assign({abn:true,addr:true},MOB)},'shift',ECO,'cont',{abn:SF.abn,addr:SF.addr,cpname:'Maria Chen',cpphone:'+61 412 345 678',bemail:'accounts@bondibeachpharmacy.com.au'});},
+  sEmm:()=>{runAt({scen:'shifts',shifts:true,e:Object.assign({abn:true,addr:true,cont:true},MOB)},'shift',ECO,'emm',{abn:SF.abn,addr:SF.addr,emm:['EPIC','MedChart']});},
+  sAdc:()=>{runAt({scen:'shifts',shifts:true,e:Object.assign({abn:true,addr:true,cont:true,emm:true},MOB)},'shift',ECO,'adc',{abn:SF.abn,addr:SF.addr,adc:'Omnicell'});},
+  sLeave:()=>{EJ.sAddr();S.addrOpen=false;S.alert='eunsaved';},
+  sCheck:()=>{eHomeAt({scen:'shifts',shifts:true,e:Object.assign({review:true},ALLCO),f:SF});S.stack.push('echeck');},
+  sRev:()=>{eHomeAt({scen:'review',shifts:true,e:Object.assign({review:true},ALLCO),f:SF});},
+  sRevSheet:()=>{EJ.sRev();S.sheet={name:'erev'};},
+  sAllRev:()=>{EJ.sRev();S.stack.push('eall');},
+  sAttn:()=>{eHomeAt({scen:'review',shifts:true,e:Object.assign({review:true,attn:true},ALLCO),f:SF});},
+  sSet:()=>{eHomeAt({scen:'review',shifts:true,e:Object.assign({review:true,ver:true},ALLCO),f:SF});}};
 
 V.welcome=()=>`${status()}<div class="scroll welcome">
   <div class="wlogo"><img src="${A.logo}" width="132" height="29" alt="Locumate"></div>
@@ -2185,9 +2274,13 @@ const otpCells=()=>[0,1,2,3,4].map(i=>`<div class="${S.otpErr?'err':S.otp[i]?'fi
 const otpBlock=()=>`<div class="otp">${otpCells()}${TOUCH?`<input class="otp-in" id="otpIn" inputmode="numeric" autocomplete="one-time-code" maxlength="5" aria-label="Code" value="${esc(S.otp||'')}" oninput="otpIn(this)">`:''}</div>`;
 function otpIn(el){const v=el.value.replace(/\D/g,'').slice(0,5);el.value=v;S.otpErr=false;S.otp='';[...v].forEach(key);if(!v)key('del');}
 const resendHTML=()=>timerV?`Resend in 0:${String(timerV).padStart(2,'0')}`:`<button class="link" style="font-size:12px" onclick="startTimer();S.otpErr=false;S.otp='';render();toast('Code sent')">Resend code</button>`;
-SH.elogo=()=>`<div class="inner">${sheetTitle('Company logo','Use a square logo. Professionals see it on your vacancies.')}<div class="stack tight">${row({t:'Take a photo',on:"S.logo=true;closeSheet();toast('Logo added')"})}${row({t:'Choose a photo',on:"S.logo=true;closeSheet();toast('Logo added')"})}${row({t:'Choose from files',on:"S.logo=true;closeSheet();toast('Logo added')"})}${S.logo?row({t:'Remove logo',on:'S.logo=false;closeSheet()'}):''}</div></div>`;
-SH.epub=()=>{const L=pubLeft();return `<div class="inner">${sheetTitle(`${epl(L.length)} left before you can publish`,"About two minutes. We'll bring you back to your vacancy.")}
-  <div class="stack tight">${L.map(p=>row({t:p.t,s:p.s,ic:p.ic,tagL:'To do',chev:false})).join('')}</div><div style="height:16px"></div>${btn('Continue','primary','startPub()')}</div>`;};
+SH.elogo=()=>`<div class="inner">${sheetTitle('Company logo','Use a square logo. Professionals see it on everything you post.')}<div class="stack tight">${row({t:'Take a photo',on:"S.logo=true;closeSheet();toast('Logo added')"})}${row({t:'Choose a photo',on:"S.logo=true;closeSheet();toast('Logo added')"})}${row({t:'Choose from files',on:"S.logo=true;closeSheet();toast('Logo added')"})}${S.logo?row({t:'Remove logo',on:'S.logo=false;closeSheet()'}):''}</div></div>`;
+SH.epub=()=>{const L=pubLeft();return `<div class="inner">${sheetTitle(`${epl(L.length)} left before you can post jobs`,'Takes a minute. Then you can post your job.')}
+  <div class="stack tight">${L.map(p=>row({t:p.t,s:p.s,ic:p.ic,tagL:'To do',chev:false})).join('')}</div><div style="height:16px"></div>${btn('Continue','primary',"startRun('mob',['mob'])")}</div>`;};
+SH.eshift=()=>{const L=shiftMissing();return `<div class="inner">${sheetTitle(`${epl(L.length)} left before you can post shifts`,'About five minutes. We check your details within 1 business day.')}
+  <div class="stack tight">${L.map(id=>{const p=eIt(id);return row({t:p.t,s:id==='cont'?p.ss:p.s,ic:p.ic,tagL:'To do',chev:false});}).join('')}</div><div style="height:16px"></div>${btn('Continue','primary',"startRun('shift',shiftMissing())")}</div>`;};
+SH.erev=()=>`<div class="inner">${sheetTitle('Shifts open after verification',"We're checking your details, usually within 1 business day. You can post jobs meanwhile.")}
+  <div class="stack tight">${row({t:'ABN',s:esc(S.f.abn||'51 824 753 556'),ic:'doc',tagL:'In review',chev:false})}${row({t:'Business address',s:esc(S.f.addr||'Shop 3, 82 Hall St, Bondi Beach NSW 2026'),ic:'pin',tagL:'In review',chev:false})}</div><div style="height:16px"></div>${btn('Got it','primary','closeSheet()')}</div>`;
 SH.esms=()=>`<div class="inner" style="overflow:visible">${sheetTitle('Check your messages',`We sent a 5-digit code to +61 ${esc((S.f.emob||'+61 412 345 678').replace(/^\+61\s*/,'').replace(/^(\d)(\d).*(\d)(\d)$/,'$1$2* *** *$3$4').replace(/^(\d\d)\d (\d)/,'$1* $2'))}`,true,'clearInterval(timerT);closeSheet()')}
   ${otpBlock()}
   <div class="otp-h">${S.otpErr?`<span class="errtxt" style="margin:0">That code didn't work. Check it and try again.</span>`:`<span>Didn't get the code? Check the number.</span>`}<span id="resend">${resendHTML()}</span></div>
@@ -2344,7 +2437,7 @@ SH.fix=()=>{const d=S.sheet.doc,add=S.sheet.mode==='add',isId=d==='id';return `<
   ${docPrev(isId?'id':'ins')}<div class="stack tight">${row({t:'Take a photo',s:isId?(S.idType==='Passport'?"Photo page. We'll guide you.":"Front and back. We'll guide you."):"We'll guide you.",on:`openCam('${d}','front','S.sheet=S._from;fixDone()',S.sheet)`})}
   ${row({t:'Choose a photo',s:'From your photo library',on:'S._from=S.sheet;fixDone()'})}${row({t:'Choose from files',s:'PDF, JPG or PNG, up to 10 MB',on:'S._from=S.sheet;fixDone()'})}
   <p class="small-note" style="margin-top:4px">${add?'Checks usually take 24–48 hours once everything is in.':"We'll check it again. This usually takes 24–48 hours."}</p></div></div>`;};
-const AL={
+const AL={...ALE,
   perm:()=>`<div class="alert"><div class="ab"><b>“Locumate” Would Like to Send You Notifications</b><span>Notifications may include alerts, sounds and icon badges. These can be configured in Settings.</span></div><div class="row2"><button onclick="toHome()">Don't Allow</button><button class="b" onclick="toHome();toast('Notifications on')">Allow</button></div></div>`,
   unsaved:()=>`<div class="alert uns"><div class="ab"><b>Finish ${itemName().toLowerCase()} later?</b><span>We'll keep what you've entered on this phone. You can send it once you fill in all required fields.</span></div><button class="b" onclick="alertSave()">Save draft</button><button class="red" onclick="alertDiscard()">Discard</button><button onclick="alertKeep()">Keep editing</button></div>`,
   unsavedOnb:()=>`<div class="alert uns"><div class="ab"><b>Finish AHPRA registration later?</b><span>We'll keep what you've entered on this phone. You can send it once you fill in all required fields.</span></div><button class="b" onclick="S.alert=null;S.ahpraDraft=true;goBack();toast('Draft saved on this phone')">Save draft</button><button class="red" onclick="S.alert=null;delete S.f.ahpra;delete S.f.exp;delete S.f.exp_raw;goBack()">Discard</button><button onclick="alertKeep()">Keep editing</button></div>`
@@ -2369,7 +2462,7 @@ function curKey(){const c=cur(),sh=S.sheet&&S.sheet.name;
 /* sheets with search or long lists keep one height while results change */
 const tallSheet=()=>{const n=S.sheet&&S.sheet.name;return ['sw','roles','filters','credpick','eemmpick'].includes(n)||(n==='pick'&&S.sheet.list==='BANKS');};
 /* sheets that sit on top of which screen */
-const SHEET_BASE={esms:'emob',eemmpick:'eemm',epub:'ehome',elogo:'company',avatar:'general',docsInfo:'role',otp:'account',upload:'docs',photo:'docs',sms:'mobile',apply:'shiftV'};
+const SHEET_BASE={esms:'emob',eemmpick:'eemm',epub:'ehome',eshift:'ehome',erev:'ehome',elogo:'company',avatar:'general',docsInfo:'role',otp:'account',upload:'docs',photo:'docs',sms:'mobile',apply:'shiftV'};
 
 /* ---------- validation (error texts: element-plus-alignment.md, section 10) ---------- */
 const dg=v=>String(v||'').replace(/\D/g,'');
@@ -2380,6 +2473,7 @@ const VAL={
   eaddr:v=>v.trim()?'':'Enter the address',
   emob:v=>/^4\d{8}$/.test(dg(v).replace(/^61/,''))?'':'Enter an Australian mobile number, like +61 412 345 678',
   cpname:v=>v.trim()?'':'Enter a name',
+  bemail:v=>v.includes('@')?'':'Enter an email like name@example.com',
   cpphone:v=>/^4\d{8}$/.test(dg(v).replace(/^61/,''))?'':'Enter an Australian mobile number, like +61 412 345 678',
   pw1:v=>v.length>=8&&/\d/.test(v)?'':'Use at least 8 characters, including a number',
   pw2:v=>v===(S.f.pw1||'')?'':"Passwords don't match",
