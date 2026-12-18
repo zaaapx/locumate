@@ -1190,7 +1190,7 @@ export function useKeyboardInset() {
   transition: bottom .2s;
 }</pre></details>
   <button class="reset" onclick="resetAll()">Restart flow</button>
-  <div class="build">Updated 30 Nov 2026, 10:30 · local, not published</div>
+  <div class="build">Updated 18 Dec 2026</div>
 </aside>
 <main class="phone" id="phone"></main>
 
@@ -1339,7 +1339,7 @@ const GROUPS=[
  ['Post a job',[['ePub','E11','Before you post a job — sheet'],['eMob','E11d','Mobile number'],['eSms','E11e','SMS code — sheet'],['eReady','E11f','Home — ready to post jobs']]],
  ['Your company · optional',[['eAbn','E12a','ABN'],['eAbnErr','E12a1','ABN — error'],['eAddr','E12b','Business address'],['eCont','E12c','Contacts'],['eEmm','E12d','EMM software'],['eEmmPick','E12d1','EMM software — picker'],['eAdc','E12e','Dispensing cabinets'],['eAdcPick','E12e1','Dispensing cabinets — sheet']]],
  ['Jobs and shifts · home',[['sHome','E20a','Shifts — after sign-up'],['sJobs','E20b','Job Board — after sign-up'],['sAll','E20c','All items'],['sMobDone','E20d','Shifts — mobile verified']]],
- ['Before you post shifts',[['sPub','E21','Before you post shifts — sheet'],['sAbn','E21a','ABN — 1 of 5'],['sAddr','E21b','Business address — 2 of 5'],['sCont','E21c','Contacts — 3 of 5'],['sEmm','E21d','EMM software — 4 of 5'],['sAdc','E21e','Dispensing cabinets — 5 of 5'],['sLeave','E21f','Leave unfinished — alert'],['sCheck','E21g','Checking your details']]],
+ ['Before you post shifts',[['sPub','E21','Before you post shifts — sheet'],['sAbn','E21a','ABN — 1 of 4'],['sCont','E21b','Contacts — 2 of 4'],['sAddr','E21c','Address and billing — 3 of 4'],['sAddrDiff','E21c1','Address and billing — different billing address'],['sSetup','E21d','Pharmacy setup — 4 of 4'],['sSoft','E21d1','Dispensing software — sheet'],['sScripts','E21d2','Average scripts — sheet'],['sLeave','E21f','Leave unfinished — alert'],['sCheck','E21g','Checking your details']]],
  ['Verification',[['sRev','E22a','Shifts — in review'],['sRevSheet','E22b','Post a shift — in review — sheet'],['sAllRev','E22c','All items — in review'],['sAttn','E23a','Shifts — needs attention'],['sSet','E24','Shifts — all set']]]];
 const SC={
   signup:{t:'1 · Sign up → Home (jobs only)',l:[...GROUPS[0][1],...GROUPS[1][1]]},
@@ -1349,7 +1349,7 @@ const SC={
   review:{t:'5 · Verification',l:GROUPS[6][1]}};
 let SCN='signup';
 const FIGURL='https://www.figma.com/design/SyRRLLJajD6Yyz8VBrpvyh/Andrii---Locumate_AUS_MobileApp--Copy-?node-id=';
-const FIG={"E00": "3510-38196", "E01": "3510-38212", "E02": "3510-38222", "E02a": "3510-38232", "E03": "3510-38255", "E03a": "3510-38280", "E03b": "3510-38313", "E03c": "3510-38346", "E10a": "3510-38378", "E10g": "3510-38392", "E10j": "3510-38407", "E10k": "3510-38421", "E10b": "3510-38435", "E10c": "3510-38467", "E11": "3510-38481", "E11d": "3510-38589", "E11e": "3510-38599", "E11f": "3510-38622", "S00": "3595-42655", "E01a": "3595-42380", "E01b": "3598-43854", "E01c": "3598-43898", "E12a": "3510-38543", "E12a1": "3510-38553", "E12b": "3510-38563", "E12c": "3510-38636", "E12d": "3510-38646", "E12d1": "3510-38658", "E12e": "3510-38699", "E12e1": "3510-38712", "E20a": "3664-42299", "E20b": "3664-42639", "E20c": "3664-42919", "E20d": "3664-43091", "E21": "3665-43260", "E21a": "3665-43641", "E21b": "3665-43738", "E21c": "3665-43837", "E21d": "3665-43901", "E21e": "3665-43960", "E21f": "3665-44067", "E21g": "3665-44106", "E22a": "3665-44283", "E22b": "3665-44383", "E22c": "3665-44728", "E23a": "3665-44900", "E24": "3665-44950"};
+const FIG={"E00": "3510-38196", "E01": "3510-38212", "E02": "3510-38222", "E02a": "3510-38232", "E03": "3510-38255", "E03a": "3510-38280", "E03b": "3510-38313", "E03c": "3510-38346", "E10a": "3510-38378", "E10g": "3510-38392", "E10j": "3510-38407", "E10k": "3510-38421", "E10b": "3510-38435", "E10c": "3510-38467", "E11": "3510-38481", "E11d": "3510-38589", "E11e": "3510-38599", "E11f": "3510-38622", "S00": "3595-42655", "E01a": "3595-42380", "E01b": "3598-43854", "E01c": "3598-43898", "E12a": "3510-38543", "E12a1": "3510-38553", "E12b": "3510-38563", "E12c": "3510-38636", "E12d": "3510-38646", "E12d1": "3510-38658", "E12e": "3510-38699", "E12e1": "3510-38712", "E20a": "3664-42299", "E20b": "3664-42639", "E20c": "3664-42919", "E20d": "3664-43091", "E21": "3665-43260", "E21a": "3665-43641", "E21b": "3665-43837", "E21c": "3665-43738", "E21d": "3665-43901", "E21f": "3708-46437", "E21g": "3665-44106", "E22a": "3665-44283", "E22b": "3665-44383", "E22c": "3665-44728", "E23a": "3665-44900", "E24": "3665-44950", "E21c1": "3708-45975", "E21d1": "3708-46465", "E21d2": "3708-46613"};
 const FIGPOST={"upload":()=>{S.idType=PREF.idType='Driver licence';render()},"L:fix":()=>{S.idType=PREF.idType='Driver licence';render()},"A:fix":()=>{S.idType=PREF.idType='Driver licence';render()},"account":()=>{stSet(1)},"otp":()=>{S.otp='491';render()},"general":()=>{stSet(1)},"avatar":()=>{pre();render()},"ahpra":()=>{setF({ahpra:'PHA0001234567'});render()},"V:filters":()=>{S.flt2={type:['Full time'],skills:['Medication packing','Vaccinations']};render()},"V:mobile":()=>{setF({mob:'412 345 678'});render()},"V:sms":()=>{S.otp='491';render()},"V:prof":()=>{stSet(2)},"V:exp":()=>{stSet(1)},"V:travel":()=>{stSet(1)},"V:super":()=>{setF({sup_fund:'AustralianSuper'});render()},"V:pexp":()=>{stSet(1)}};
 const STSEM={
  role:{Start:'01',Filled:'01a'},
@@ -1707,15 +1707,25 @@ const eAddrList=()=>{EADDR.forEach(x=>{if(!ADDR.includes(x))ADDR.push(x);});};
 const EIT={mob:{t:'Mobile number',s:"We'll text you a code",a:'Verify',ic:'phone'},
   abn:{t:'ABN',s:'11 digits, we check it with the ABR',ls:'Australian Business Number, 11 digits',a:'Add',ic:'doc'},
   addr:{t:'Business address',s:'Where professionals will work',a:'Add',ic:'pin'},
-  cont:{t:'Contacts',s:'Shown after a booking is confirmed',ss:'Contact person and billing email',a:'Add',ic:'faceid'},
+  cont:{t:'Contacts',s:'Shown after a booking is confirmed',ss:'Main and second contact',a:'Add',ic:'faceid'},
   emm:{t:'EMM software',s:'Electronic medication management',a:'Add',ic:'doc'},
-  adc:{t:'Dispensing cabinets',s:'Automated dispensing cabinets (ADC)',a:'Add',ic:'grid'}};
+  adc:{t:'Dispensing cabinets',s:'Automated dispensing cabinets (ADC)',a:'Add',ic:'grid'},
+  addrb:{t:'Address and billing',s:'Business address and invoices',a:'Add',ic:'pin'},
+  setup:{t:'Pharmacy setup',s:'Scripts, software and services',a:'Add',ic:'grid'},
+  photo:{t:'Photos and videos',s:'Show professionals your pharmacy',a:'Add',ic:'cam'}};
 const ECO=['abn','addr','cont','emm','adc'];
+/* jobs and shifts (Community Pharmacy, client recording 18 Dec): 4 items before the check */
+const ESH=['abn','cont','addrb','setup'];
+const SCR=['0–50','50–100','100–150','150–200','200–250','250–300','300–350','350–400','400+'];
+const SERV=['Telehealth','Needle and Syringe Service','Compounding','Immunisation provider','Dose administration aids','Opioid substitution program','Medicinal Cannabis','Vaccination'];
+const eLists=()=>{PL.SOFT=PL.SOFT||['Amfac','Clear Dispense','Dispense Works','FRED','Fred Dispense','Fred Dispense Plus','FredNXT','LOTS','Minfos','Mountain Top','MyScript','Pos Works','RxOne','ScriptPro','Simple','Z Software','Other'];PL.ROBO=PL.ROBO||['Willach','BD Rowa','Meditech','Others'];return '';};
 const EMM=['iPharmacy','Meditech','Merlin','Merlin MAP','CHARM (Chemotherapy ARIA System)','Cerner Millennium','EPIC','MedChart','BestMED','FRED Dispense'];
 const eS=()=>S.e||(S.e={});
 /* which company types can post shifts is still to confirm with Locumate: here Community Pharmacy */
 const eShifts=()=>S.f.ctype==='Community Pharmacy';
-const coLeft=()=>ECO.filter(id=>!eS()[id]);
+const ecoL=()=>S.f.ctype==='Hospital Pharmacy'?ECO:ECO.slice(0,3);
+const coList=()=>eShifts()?ESH:ecoL();
+const coLeft=()=>coList().filter(id=>!eS()[id]);
 const epl=n=>`${n} item${n===1?'':'s'}`;
 const eIt=id=>Object.assign({id},EIT[id]);
 const pubLeft=()=>eS().mob?[]:[eIt('mob')];
@@ -1736,7 +1746,7 @@ function runNext(id,skip){if(!skip)eS()[id]=true;const r=S.run;S.err={};
   r.i++;if(r.i<r.list.length){S.sheet=null;S.stack.pop();S.stack.push('e'+r.list[r.i]);return render();}
   const m=r.mode;S.run=null;
   if(m==='mob'){S.justReady=true;return eToHome('You can post jobs now.');}
-  if(m==='opt')return eToHome(skip&&!ECO.some(x=>eS()[x])?'':'Saved to your company profile');
+  if(m==='opt')return eToHome(skip&&!coList().some(x=>eS()[x])?'':'Saved to your company profile');
   if(m==='fix'){eS().attn=false;return eToHome('ABN sent for review');}
   eS().review=true;S.sheet=null;S.stack=['ehome','echeck'];render();}
 const pubDone=id=>{clearInterval(timerT);S.sheet=null;runNext(id);};
@@ -1749,7 +1759,7 @@ const runFoot=(id,on)=>{const r=S.run,last=!r||r.i===r.list.length-1;
 function abnSave(){if(!check(['abn']))return;runNext('abn');}
 function addrSave(){if(!(S.f.addr||'').trim()){S.addrOpen=true;render();const i=document.getElementById('addr');if(i)i.focus();return;}S.addrOpen=false;runNext('addr');}
 function emobSend(){if(!check(['emob']))return;S.otp='';openSheet('esms');startTimer();}
-function contSave(){const sh=S.run&&S.run.mode==='shift';if(!check(sh?['cpname','cpphone','bemail']:['cpname','cpphone']))return;runNext('cont');}
+function contSave(){if(!check(['cpname','cpphone']))return;runNext('cont');}
 function emmTg(x){const a=S.f.emm||[];S.f.emm=a.includes(x)?a.filter(y=>y!==x):[...a,x];render();}
 function emmListHTML(){const sel=S.f.emm||[],q=(S.emq||'').trim().toLowerCase();
   if(q){const r=EMM.filter(x=>x.toLowerCase().includes(q));return `<div class="sr" aria-live="polite">${r.length} results</div>${r.length?`<div class="cklist">${r.map(x=>ck(sel.includes(x),esc(x),`emmTg('${esc(x)}')`)).join('')}</div>`:noRes('No systems found',"sClear('emq')")}`;}
@@ -1776,11 +1786,12 @@ const revCard=()=>`<div class="scard allset" role="status"><svg width="32" heigh
 function eCard(){const e=eS(),sh=eShifts(),cl=coLeft();
   const c=o=>homeCard(o).replace("go('all')","go('eall')");
   if(!e.mob){const m=eIt('mob');return c({h:'Finish your account setup',seg:sh?segs(1,6):segs(3,4),sub:'1 item left before you can post jobs',t:m.t,s:'Needed to post jobs',a:'Verify',ic:'phone',on:"startRun('mob',['mob'])"});}
-  if(!sh)return allSetCard('You can post jobs.');
+  const so=(n,where,id)=>{if(!n)return '';const x=eIt(id);return c({h:'Stand out to professionals',sub:`${n} optional item${n>1?'s':''} · professionals see ${n>1?'these':'it'} on your ${where}`,t:x.t,s:id==='abn'?'Australian Business Number':id==='photo'?'Show your pharmacy':x.s,a:'Add',ic:x.ic,on:id==='photo'?'soon()':`startRun('opt',coLeft(),'${id}')`});};
+  if(!sh)return allSetCard('You can post jobs.')+so(cl.length,'jobs',cl[0]);
   if(e.attn)return c({h:'Your ABN needs attention',sub:"We couldn't verify this ABN. Check the number and try again.",t:'ABN',s:'Not found on the ABR',a:'Re-enter',ic:'doc',on:"startRun('fix',['abn'])"});
-  if(!e.review&&cl.length){const p=eIt(cl[0]);return c({h:'Finish your account setup',seg:segs(Math.min(6,7-cl.length),6),sub:`${epl(cl.length)} left before you can post shifts`,t:p.t,s:'Needed to post shifts',a:p.a,ic:p.ic,on:`startRun('shift',coLeft())`});}
+  if(!e.review&&cl.length){const p=eIt(cl[0]);return c({h:'Finish your account setup',seg:segs(6-cl.length,6),sub:`${epl(cl.length)} left before you can post shifts`,t:p.t,s:'Needed to post shifts',a:p.a,ic:p.ic,on:`startRun('shift',coLeft())`});}
   if(!e.ver)return revCard();
-  return allSetCard('You can post shifts and jobs.');}
+  return allSetCard('You can post shifts and jobs.')+so(e.photo?0:1,'shifts and jobs','photo');}
 V.ehome=()=>{const k=eShifts()?(S.etabK||'shifts'):'jobs',TB=ETAB[k==='shifts'?'shifts':'jobs'],t=S.etab||0,T=TB[t];
   return `${status()}${hdrHome()}<div class="scroll home"><div class="hstack">${eCard()}
   <div class="shifts"><div class="shead"><div class="tsearch"><div class="trow"><b>${k==='shifts'?'My Shifts':'My Jobs'}</b><button class="ibtn" aria-label="Filters" onclick="soon()">${IC.filter}</button></div>
@@ -1791,7 +1802,7 @@ V.ehome=()=>{const k=eShifts()?(S.etabK||'shifts'):'jobs',TB=ETAB[k==='shifts'?'
 const eRow=(id,o)=>{const x=eIt(id);return row(Object.assign({t:x.t,s:x.ls||x.s,ic:x.ic},o));};
 const coDone=()=>row({t:'Company details',s:esc((S.f.cname||'Sunrise Hospital Pharmacy')+' · '+(S.f.csub||S.f.ctype||'Public hospital')),ic:'brief',tagL:'Done',on:"soon()"});
 V.eall=()=>{const e=eS(),sh=eShifts(),cl=coLeft();
-  if(!sh){const o=cl,d=ECO.filter(x=>e[x]),n=e.mob?0:1;
+  if(!sh){const o=cl,d=ecoL().filter(x=>e[x]),n=e.mob?0:1;
     return `${status()}${header({title:'Account setup'})}<div class="scroll stack">
     <div style="margin-bottom:12px">${titleBlock(n?'1 item left':"You're all set",n?'Add your mobile number to post jobs.':'You can post jobs.')}</div>
     ${n?`<div class="overline">To post jobs</div><div class="stack tight">${eRow('mob',{tagL:'Verify',tagK:'required',on:"startRun('mob',['mob'])"})}</div>`:''}
@@ -1802,17 +1813,18 @@ V.eall=()=>{const e=eS(),sh=eShifts(),cl=coLeft();
   const sub=e.ver?'You can post shifts and jobs.':rev?'Usually within 1 business day. You can post jobs meanwhile.':!e.mob?`Add your mobile number to post jobs.${cl.length?` Then finish ${epl(cl.length)} to post shifts.`:''}`:`Finish ${epl(cl.length)} to post shifts.`;
   const shRow=id=>{const x=eIt(id),s=id==='abn'&&S.f.abn&&e[id]?esc(S.f.abn):id==='cont'?x.ss:(x.ls||x.s);
     if(e.attn&&id==='abn')return row({t:x.t,s:'Not found on the ABR',ic:x.ic,tagL:'Re-enter',tagK:'required',on:"startRun('fix',['abn'])"});
-    if(e.review&&!e.ver&&(id==='abn'||id==='addr'))return row({t:x.t,s,ic:x.ic,tagL:'In review',chev:false});
+    if(e.review&&!e.ver&&(id==='abn'||id==='addrb'))return row({t:x.t,s:id==='addrb'?esc(S.f.addr||'Shop 3, 82 Hall St, Bondi Beach NSW 2026'):s,ic:x.ic,tagL:'In review',chev:false});
     if(e[id])return row({t:x.t,s,ic:x.ic,tagL:'Done',chev:false});
     return row({t:x.t,s,ic:x.ic,tagL:'Add',tagK:'required',on:`startRun('shift',coLeft(),'${id}')`});};
   return `${status()}${header({title:'Account setup'})}<div class="scroll stack">
   <div style="margin-bottom:12px">${titleBlock(title,sub)}</div>
   <div class="overline">To post jobs</div><div class="stack tight">${e.mob?row({t:'Mobile number',s:esc(S.f.emob||'+61 412 345 678'),ic:'phone',tagL:'Done',chev:false}):eRow('mob',{tagL:'Verify',tagK:'required',on:"startRun('mob',['mob'])"})}</div>
-  <div class="overline">To post shifts · checked within 1 business day</div><div class="stack tight">${ECO.map(shRow).join('')}</div>
+  <div class="overline">To post shifts · checked within 1 business day</div><div class="stack tight">${ESH.map(shRow).join('')}</div>
+  ${e.photo?'':`<div class="overline">Your company · optional</div><div class="stack tight">${eRow('photo',{tagL:'Add',tagK:'neutral',on:'soon()'})}</div>`}
   <div class="overline">Done</div><div class="stack tight">${coDone()}</div></div>`;};
 V.echeck=()=>`${status()}<div class="scroll stack" style="padding-top:20px;gap:12px">
-  <div class="st">${ill('shield')}<h2>We're checking your details</h2><p>Our team checks your ABN and business address. This usually takes up to 1 business day.</p></div>
-  <div class="overline" style="margin:0 0 -12px">What we check</div><div class="stack tight">${row({t:'ABN',s:esc(S.f.abn||'51 824 753 556'),ic:'doc',tagL:'In review',chev:false})}${row({t:'Business address',s:esc(S.f.addr||'Shop 3, 82 Hall St, Bondi Beach NSW 2026'),ic:'pin',tagL:'In review',chev:false})}</div>
+  <div class="st">${ill('shield')}<h2>We're checking your details</h2><p>Our team checks your business details. This usually takes up to 1 business day.</p></div>
+  <div class="overline" style="margin:0 0 -12px">What we check</div><div class="stack tight">${row({t:'ABN',s:esc(S.f.abn||'51 824 753 556'),ic:'doc',tagL:'In review',chev:false})}${row({t:'Address and billing',s:esc(S.f.addr||'Shop 3, 82 Hall St, Bondi Beach NSW 2026'),ic:'pin',tagL:'In review',chev:false})}</div>
   <p class="small-note">We'll send you a notification when you're verified. Meanwhile, you can post jobs.</p>
   </div><div class="foot">${btn('Turn on notifications','primary',"S.alert='eperm';render()")}${btn('Not now','text','eToHome()')}</div>`;
 V.eabn=()=>`${status()}${runHdr()}<div class="scroll stack" style="--tg:24px">
@@ -1829,10 +1841,42 @@ V.emob=()=>`${status()}${runHdr()}<div class="scroll stack" style="--tg:24px">
   ${sinput('Mobile number *','emob',SUG.emob='+61 412 345 678','','tel','From My Card')}
   </div><div class="foot">${btn('Send code','primary','emobSend()')}</div>`;
 V.econt=()=>{const sh=S.run&&S.run.mode==='shift';return `${status()}${runHdr()}<div class="scroll stack" style="--tg:24px">
-  <div style="margin-bottom:12px">${sh?titleBlock('Contacts and billing','We share contacts only with professionals who confirm a booking.'):titleBlock('Contacts for professionals','We share them only with professionals who confirm a booking.')}</div>
-  ${sinput(sh?'Main contact name *':'Contact name *','cpname',SUG.cpname='Maria Chen','','text','')}${sinput(sh?'Main contact phone *':'Contact phone *','cpphone',SUG.cpphone='+61 412 345 678','','tel','')}
-  ${sh?sinput('Billing email *','bemail',SUG.bemail='accounts@bondibeachpharmacy.com.au','We send invoices for booked shifts here','email','')+sinput('Second contact name','cp2name','','','text','')+sinput('Second contact phone','cp2phone','','','tel',''):''}
+  <div style="margin-bottom:12px">${sh?titleBlock('Contacts','We share them only with professionals who confirm a booking.'):titleBlock('Contacts for professionals','We share them only with professionals who confirm a booking.')}</div>
+  ${sinput(sh?'Main contact name *':'Contact name *','cpname',SUG.cpname='Maria Chen','','text','')}${sinput(sh?'Main contact phone *':'Contact phone *','cpphone',SUG.cpphone=S.f.emob||'+61 412 345 678','','tel','')}
+  ${sh?sinput('Second contact name','cp2name','','','text','')+sinput('Second contact phone','cp2phone','','','tel',''):''}
   </div><div class="foot">${runFoot('cont','contSave()')}</div>`;};
+/* address and billing: one step; billing = business address unless unticked */
+V.eaddrb=()=>{eAddrList();if(S.f.bsame===undefined)S.f.bsame=true;if(S.f.bemail===undefined)S.f.bemail=S.f.email||'andrii@example.com';
+  return `${status()}${runHdr()}<div class="scroll stack" style="--tg:24px">
+  <div style="margin-bottom:12px">${titleBlock('Address and billing','Where professionals come to work and where we send invoices.')}</div>
+  ${addrField().replace('City and state *','Address *').replace('Start typing your suburb or city','Start typing the address')}
+  ${sinput('Unit or shop number','eunit',SUG.eunit='Shop 3','','text','')}
+  ${ck(S.f.bsame,'Use this address for invoices',"S.f.bsame=!S.f.bsame;render()")}
+  ${S.f.bsame?'':sinput('Billing address *','baddr',SUG.baddr='PO Box 120, Bondi Beach NSW 2026','','text','')+sinput('Mailbox number','bmail','','','text','')}
+  ${sinput('Billing email *','bemail','','We send invoices here','email','')}
+  ${S.f.bsame?'':sinput('Additional billing email','bemail2','','','email','')}
+  </div><div class="foot">${runFoot('addrb','addrbSave()')}</div>`;};
+function addrbSave(){if(!(S.f.addr||'').trim()){S.addrOpen=true;render();const i=document.getElementById('addr');if(i)i.focus();return;}
+  if(!check(S.f.bsame?['bemail']:['baddr','bemail']))return;S.addrOpen=false;runNext('addrb');}
+/* pharmacy setup: client's Work Environment + Robotic Dispensing in one step */
+const chipsSel=(key,opts,multi)=>`<div class="chips" role="${multi?'group':'radiogroup'}">${opts.map(v=>{const on=multi?(S.f[key]||[]).includes(v):S.f[key]===v;return `<button role="${multi?'checkbox':'radio'}" aria-checked="${on}" class="chip ${on?'on':''}" onclick="${multi?`eTg('${key}','${esc(v)}')`:`S.f['${key}']='${esc(v)}';render()`}">${esc(v)}</button>`;}).join('')}</div>`;
+function eTg(k,v){const a=S.f[k]||[];S.f[k]=a.includes(v)?a.filter(x=>x!==v):[...a,v];if(S.err)delete S.err[k];render();}
+const eErr=k=>(S.err||{})[k]?`<span class="errtxt">${S.err[k]}</span>`:'';
+const SCRF=[['scr_wd','Average scripts per day (weekdays) *'],['scr_sa','Average scripts on Saturday *'],['scr_su','Average scripts on Sunday *']];
+V.esetup=()=>`${eLists()}${status()}${runHdr()}<div class="scroll stack" style="--tg:24px">
+  <div style="margin-bottom:12px">${titleBlock('Pharmacy setup','Professionals see this when they look at your shifts.')}</div>
+  ${SCRF.map(([k,l])=>selBox(l,S.f[k]||'',`openSheet('escripts',{key:'${k}',title:'${l.replace(' *','')}'})`)+eErr(k)).join('')}
+  ${selBox('Dispensing software *',S.f.soft||'',"openSheet('pick',{key:'soft',title:'Dispensing software',list:'SOFT'})")}${eErr('soft')}
+  ${S.f.soft==='Other'?sinput('Other software *','softo','','','text',''):''}
+  <div><div class="overline" style="margin:0 0 8px">Services *</div>${chipsSel('serv',SERV,true)}${eErr('serv')}</div>
+  <div><div class="overline" style="margin:0 0 8px">Do you use a robotic dispensing system? *</div>${chipsSel('robo',['Yes','No'],false)}${eErr('robo')}</div>
+  ${S.f.robo==='Yes'?selBox('Robotic dispensing system *',S.f.robos||'',"openSheet('pick',{key:'robos',title:'Robotic dispensing system',list:'ROBO'})")+eErr('robos'):''}
+  ${S.f.robo==='Yes'&&S.f.robos==='Others'?sinput('Other robotic dispensing system *','roboo','','','text',''):''}
+  </div><div class="foot">${runFoot('setup','setupSave()')}</div>`;
+function setupSave(){const e={};SCRF.forEach(([k])=>{if(!S.f[k])e[k]='Choose an option';});if(!S.f.soft)e.soft='Choose an option';
+  if(!(S.f.serv||[]).length)e.serv='Choose at least one service';if(!S.f.robo)e.robo='Choose Yes or No';if(S.f.robo==='Yes'&&!S.f.robos)e.robos='Choose an option';
+  if(Object.keys(e).length){S.err=e;return render();}
+  if(S.f.soft==='Other'&&!check(['softo']))return;if(S.f.robo==='Yes'&&S.f.robos==='Others'&&!check(['roboo']))return;runNext('setup');}
 V.eemm=()=>{const sel=S.f.emm||[];return `${status()}${runHdr()}<div class="scroll stack" style="--tg:24px">
   <div style="margin-bottom:12px">${titleBlock('EMM software','Electronic medication management systems you use.')}</div>
   ${selBox(sel.length?`EMM software · ${sel.length} selected`:'EMM software',sel.join(', '),"openSheet('eemmpick')")}
@@ -1854,15 +1898,17 @@ const eKey=(c,sh)=>{
   if(c==='eall')return eShifts()?(e.review&&!e.ver?'sAllRev':'sAll'):'eAll';
   if(c==='echeck')return 'sCheck';
   if(c==='eabn')return (S.err||{}).abn?'eAbnErr':shf?'sAbn':'eAbn';
-  if(c==='eaddr')return shf?'sAddr':'eAddr';
+  if(c==='eaddr')return 'eAddr';
+  if(c==='eaddrb')return S.f.bsame===false?'sAddrDiff':'sAddr';
+  if(c==='esetup'){if(sh==='escripts')return 'sScripts';if(sh==='pick')return 'sSoft';return 'sSetup';}
   if(c==='emob')return sh==='esms'?'eSms':'eMob';
   if(c==='econt')return shf?'sCont':'eCont';
-  if(c==='eemm')return sh==='eemmpick'?'eEmmPick':shf?'sEmm':'eEmm';
-  if(c==='eadc')return sh==='pick'?'eAdcPick':shf?'sAdc':'eAdc';
+  if(c==='eemm')return sh==='eemmpick'?'eEmmPick':'eEmm';
+  if(c==='eadc')return sh==='pick'?'eAdcPick':'eAdc';
   return null;};
 const HOSP={cname:'Sunrise Hospital Pharmacy',ctype:'Hospital Pharmacy',csub:'Public hospital'},COMM={cname:'Bondi Beach Pharmacy',ctype:'Community Pharmacy'};
 const eHomeAt=(o)=>{S=fresh();S.scen=o.scen||'signup';S.acct='Employer';S.f=Object.assign({},o.shifts?COMM:HOSP,o.f||{});S.e=Object.assign({},o.e||{});S.etab=o.tab||0;S.etabK=o.shifts?(o.tabK||'shifts'):'jobs';S.stack=['ehome'];};
-const MOB={mob:true},ALLCO={mob:true,abn:true,addr:true,cont:true,emm:true,adc:true};
+const MOB={mob:true},ALLCO={mob:true,abn:true,addr:true,cont:true,emm:true,adc:true,addrb:true,setup:true};
 const runAt=(o,mode,list,id,f)=>{eHomeAt(o);S.run={mode,list,i:list.indexOf(id)};Object.assign(S.f,f||{});S.stack.push('e'+id);};
 const SF={abn:'51 824 753 556',addr:'Shop 3, 82 Hall St, Bondi Beach NSW 2026',emob:'+61 412 345 678'};
 GD={mode:'emp',prof:{init:'OB',name:'Olivia Bennett',role:'Pharmacist · Sydney NSW',skills:['Dispensing','Vaccinations'],ph:GPH.ob}};
@@ -1896,12 +1942,14 @@ const EJ={guide1:()=>{EJ.erole();S.stack.push('guide');S.gi=0;},guide2:()=>{EJ.e
   sAll:()=>{eHomeAt({scen:'shifts',shifts:true});S.stack.push('eall');},
   sMobDone:()=>{eHomeAt({scen:'shifts',shifts:true,e:MOB});},
   sPub:()=>{eHomeAt({scen:'shifts',shifts:true,e:MOB});S.sheet={name:'eshift'};},
-  sAbn:()=>{runAt({scen:'shifts',shifts:true,e:MOB},'shift',ECO,'abn',{abn:SF.abn});},
-  sAddr:()=>{runAt({scen:'shifts',shifts:true,e:Object.assign({abn:true},MOB)},'shift',ECO,'addr',{abn:SF.abn,addr:'Swanston St'});S.addrOpen=true;},
-  sCont:()=>{runAt({scen:'shifts',shifts:true,e:Object.assign({abn:true,addr:true},MOB)},'shift',ECO,'cont',{abn:SF.abn,addr:SF.addr,cpname:'Maria Chen',cpphone:'+61 412 345 678',bemail:'accounts@bondibeachpharmacy.com.au'});},
-  sEmm:()=>{runAt({scen:'shifts',shifts:true,e:Object.assign({abn:true,addr:true,cont:true},MOB)},'shift',ECO,'emm',{abn:SF.abn,addr:SF.addr,emm:['EPIC','MedChart']});},
-  sAdc:()=>{runAt({scen:'shifts',shifts:true,e:Object.assign({abn:true,addr:true,cont:true,emm:true},MOB)},'shift',ECO,'adc',{abn:SF.abn,addr:SF.addr,adc:'Omnicell'});},
-  sLeave:()=>{EJ.sAddr();S.addrOpen=false;S.alert='eunsaved';},
+  sAbn:()=>{runAt({scen:'shifts',shifts:true,e:MOB},'shift',ESH,'abn',{abn:SF.abn});},
+  sCont:()=>{runAt({scen:'shifts',shifts:true,e:Object.assign({abn:true},MOB)},'shift',ESH,'cont',{abn:SF.abn,cpname:'Maria Chen',cpphone:'+61 412 345 678'});},
+  sAddr:()=>{runAt({scen:'shifts',shifts:true,e:Object.assign({abn:true,cont:true},MOB)},'shift',ESH,'addrb',{abn:SF.abn,addr:'82 Hall St, Bondi Beach NSW 2026',eunit:'Shop 3',bsame:true,bemail:'andrii@example.com'});},
+  sAddrDiff:()=>{EJ.sAddr();S.f.bsame=false;S.f.baddr='PO Box 120, Bondi Beach NSW 2026';},
+  sSetup:()=>{runAt({scen:'shifts',shifts:true,e:Object.assign({abn:true,cont:true,addrb:true},MOB)},'shift',ESH,'setup',Object.assign({},SF,{cpname:'Maria Chen',cpphone:'+61 412 345 678',bemail:'andrii@example.com',scr_wd:'50–100',scr_sa:'50–100',scr_su:'50–100',soft:'Fred Dispense Plus',serv:['Dose administration aids','Vaccination'],robo:'Yes',robos:'BD Rowa'}));},
+  sSoft:()=>{EJ.sSetup();S.sheet={name:'pick',key:'soft',title:'Dispensing software',list:'SOFT'};},
+  sScripts:()=>{EJ.sSetup();S.sheet={name:'escripts',key:'scr_wd',title:'Average scripts per day (weekdays)'};},
+  sLeave:()=>{EJ.sAddr();S.alert='eunsaved';},
   sCheck:()=>{eHomeAt({scen:'shifts',shifts:true,e:Object.assign({review:true},ALLCO),f:SF});S.stack.push('echeck');},
   sRev:()=>{eHomeAt({scen:'review',shifts:true,e:Object.assign({review:true},ALLCO),f:SF});},
   sRevSheet:()=>{EJ.sRev();S.sheet={name:'erev'};},
@@ -2280,7 +2328,7 @@ SH.epub=()=>{const L=pubLeft();return `<div class="inner">${sheetTitle(`${epl(L.
 SH.eshift=()=>{const L=shiftMissing();return `<div class="inner">${sheetTitle(`${epl(L.length)} left before you can post shifts`,'About five minutes. We check your details within 1 business day.')}
   <div class="stack tight">${L.map(id=>{const p=eIt(id);return row({t:p.t,s:id==='cont'?p.ss:p.s,ic:p.ic,tagL:'To do',chev:false});}).join('')}</div><div style="height:16px"></div>${btn('Continue','primary',"startRun('shift',shiftMissing())")}</div>`;};
 SH.erev=()=>`<div class="inner">${sheetTitle('Shifts open after verification',"We're checking your details, usually within 1 business day. You can post jobs meanwhile.")}
-  <div class="stack tight">${row({t:'ABN',s:esc(S.f.abn||'51 824 753 556'),ic:'doc',tagL:'In review',chev:false})}${row({t:'Business address',s:esc(S.f.addr||'Shop 3, 82 Hall St, Bondi Beach NSW 2026'),ic:'pin',tagL:'In review',chev:false})}</div><div style="height:16px"></div>${btn('Got it','primary','closeSheet()')}</div>`;
+  <div class="stack tight">${row({t:'ABN',s:esc(S.f.abn||'51 824 753 556'),ic:'doc',tagL:'In review',chev:false})}${row({t:'Address and billing',s:esc(S.f.addr||'Shop 3, 82 Hall St, Bondi Beach NSW 2026'),ic:'pin',tagL:'In review',chev:false})}</div><div style="height:16px"></div>${btn('Got it','primary','closeSheet()')}</div>`;
 SH.esms=()=>`<div class="inner" style="overflow:visible">${sheetTitle('Check your messages',`We sent a 5-digit code to +61 ${esc((S.f.emob||'+61 412 345 678').replace(/^\+61\s*/,'').replace(/^(\d)(\d).*(\d)(\d)$/,'$1$2* *** *$3$4').replace(/^(\d\d)\d (\d)/,'$1* $2'))}`,true,'clearInterval(timerT);closeSheet()')}
   ${otpBlock()}
   <div class="otp-h">${S.otpErr?`<span class="errtxt" style="margin:0">That code didn't work. Check it and try again.</span>`:`<span>Didn't get the code? Check the number.</span>`}<span id="resend">${resendHTML()}</span></div>
@@ -2290,6 +2338,8 @@ SH.eemmpick=()=>{const sel=S.f.emm||[];return `<div class="sh-head" style="borde
   <div style="margin-top:16px">${sfield('emq','Search systems','System name',S.emq,"S.emq=this.value;emmList()")}</div>
   ${sel.length?`<div class="toks">${sel.map(x=>`<button class="tk" aria-label="Remove ${esc(x)}" onclick="emmTg('${esc(x)}')">${esc(x)}</button>`).join('')}<button class="link" onclick="S.f.emm=[];render()">Clear all</button></div>`:''}</div>
   <div class="inner" id="emmList">${emmListHTML()}</div><div class="sh-foot" style="border:0">${btn('Done','primary','closeSheet()')}</div>`;};
+
+SH.escripts=()=>`<div class="inner">${sheetTitle(S.sheet.title,'')}<div class="chips" role="radiogroup" style="margin-top:16px">${SCR.map(v=>`<button role="radio" aria-checked="${S.f[S.sheet.key]===v}" class="chip ${S.f[S.sheet.key]===v?'on':''}" onclick="S.f['${S.sheet.key}']='${v}';if(S.err)delete S.err['${S.sheet.key}'];closeSheet()">${v}</button>`).join('')}</div><div style="height:16px"></div></div>`;
 
 SH.otp=()=>`<div class="inner" style="overflow:visible">${sheetTitle('Check your inbox',`We sent a 5-digit code to <b>${esc(S.email)}</b>`,true,'clearInterval(timerT);closeSheet()')}
   ${otpBlock()}
@@ -2462,7 +2512,7 @@ function curKey(){const c=cur(),sh=S.sheet&&S.sheet.name;
 /* sheets with search or long lists keep one height while results change */
 const tallSheet=()=>{const n=S.sheet&&S.sheet.name;return ['sw','roles','filters','credpick','eemmpick'].includes(n)||(n==='pick'&&S.sheet.list==='BANKS');};
 /* sheets that sit on top of which screen */
-const SHEET_BASE={esms:'emob',eemmpick:'eemm',epub:'ehome',eshift:'ehome',erev:'ehome',elogo:'company',avatar:'general',docsInfo:'role',otp:'account',upload:'docs',photo:'docs',sms:'mobile',apply:'shiftV'};
+const SHEET_BASE={esms:'emob',eemmpick:'eemm',epub:'ehome',eshift:'ehome',erev:'ehome',elogo:'company',escripts:'esetup',avatar:'general',docsInfo:'role',otp:'account',upload:'docs',photo:'docs',sms:'mobile',apply:'shiftV'};
 
 /* ---------- validation (error texts: element-plus-alignment.md, section 10) ---------- */
 const dg=v=>String(v||'').replace(/\D/g,'');
@@ -2474,6 +2524,9 @@ const VAL={
   emob:v=>/^4\d{8}$/.test(dg(v).replace(/^61/,''))?'':'Enter an Australian mobile number, like +61 412 345 678',
   cpname:v=>v.trim()?'':'Enter a name',
   bemail:v=>v.includes('@')?'':'Enter an email like name@example.com',
+  baddr:v=>v.trim()?'':'Enter the billing address',
+  softo:v=>v.trim()?'':'Enter the software you use',
+  roboo:v=>v.trim()?'':'Enter the system you use',
   cpphone:v=>/^4\d{8}$/.test(dg(v).replace(/^61/,''))?'':'Enter an Australian mobile number, like +61 412 345 678',
   pw1:v=>v.length>=8&&/\d/.test(v)?'':'Use at least 8 characters, including a number',
   pw2:v=>v===(S.f.pw1||'')?'':"Passwords don't match",
